@@ -54,3 +54,5 @@ Short post-mortems written after picks are graded. The analyst reads the most re
 - **2026-11-22** `2026-11-22:nfl:NO@CHI:spread:away`: Saints +11.5 covered (lost 21-13). Four models (SportsLine, Covers AI, Statz, Opta) all under the number; Bears offense stalls vs decent D. Big NFL dogs with 3+ model agreement are worth 0.5u.
 - **2026-11-24** `2026-11-24:nba:DET@ORL:spread:away`: Pistons -2.5 won 104-86 even without Cunningham; market overreacted to his injury, two models were right.
 - **2026-11-24** `2026-11-24:nba:BOS@WAS:spread:home`: Wizards +10.5 lost 131-116: Tatum 41 off a 4-game skid. Fading a slumping elite team with a double-digit dog is risky; star bounce-back spots deserve respect.
+- **2026-11-28** `2026-11-28:nba:BKN@CHA:spread:away`: Nets +6.5 won outright 118-116 (led by 27). Two models under the number on a bad-vs-bad game held.
+- **2026-11-28** `2026-11-28:nba:ORL@WAS:moneyline:away`: Magic ML won 116-91. Thin-edge favorite ML with two models agreeing paid; keep stakes small.

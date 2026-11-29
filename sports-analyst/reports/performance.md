@@ -4,7 +4,7 @@
 
 | | Record | Units | ROI | Bets |
 |---|---|---|---|---|
-| All | 29-22-1 | -0.74 | -2.3% | 52 |
+| All | 31-22-1 | +0.09 | 0.3% | 54 |
 
 ## By league
 
@@ -13,7 +13,7 @@
 | epl | 2-1-0 | +0.62 | 41.7% | 3 |
 | ligue1 | 0-1-0 | -0.5 | -100.0% | 1 |
 | mlb | 1-1-0 | -0.3 | -14.8% | 2 |
-| nba | 2-2-0 | -0.1 | -4.9% | 4 |
+| nba | 4-2-0 | +0.73 | 24.4% | 6 |
 | ncaaf | 11-10-0 | -2.1 | -15.9% | 21 |
 | nfl | 10-6-1 | +0.96 | 9.2% | 17 |
 | ucl | 2-0-0 | +0.87 | 87.0% | 2 |
@@ -23,8 +23,8 @@
 
 | | Record | Units | ROI | Bets |
 |---|---|---|---|---|
-| moneyline | 8-3-0 | +2.04 | 27.1% | 11 |
-| spread | 19-16-1 | -0.46 | -2.1% | 36 |
+| moneyline | 9-3-0 | +2.38 | 29.7% | 12 |
+| spread | 20-16-1 | +0.03 | 0.2% | 37 |
 | total | 2-3-0 | -2.32 | -61.8% | 5 |
 
 Pending picks: 2
@@ -35,14 +35,14 @@ Beat the closing line on **20.0%** of 10 picks; average +0.2 points and +0.1% im
 
 ## Calibration
 
-Predicted 55.0% vs. actual 56.9% over 51 bets (Brier 0.245). Edge factor: **1.2** (the analyst scales its estimated edge by this).
+Predicted 55.1% vs. actual 58.5% over 53 bets (Brier 0.243). Edge factor: **1.2** (the analyst scales its estimated edge by this).
 
 | Predicted range | Bets | Avg predicted | Actual win rate |
 |---|---|---|---|
 | 0%-50% | 2 | 46.0% | 0.0% |
-| 50%-55% | 19 | 53.6% | 63.2% |
+| 50%-55% | 20 | 53.6% | 65.0% |
 | 55%-60% | 27 | 56.0% | 55.6% |
-| 60%-65% | 3 | 60.3% | 66.7% |
+| 60%-65% | 4 | 60.5% | 75.0% |
 
 ## By angle
 
@@ -54,7 +54,7 @@ Predicted 55.0% vs. actual 56.9% over 51 bets (Brier 0.245). Edge factor: **1.2*
 | injury_edge | 13-5 | +3.85 | 19 |
 | key_number | 2-3 | -0.84 | 5 |
 | low_scoring_script | 0-2 | -2.0 | 2 |
-| model_consensus | 3-1 | +0.89 | 4 |
+| model_consensus | 5-1 | +1.72 | 6 |
 | model_disagreement | 19-13 | +1.95 | 33 |
 | pitching_mismatch | 1-1 | -0.3 | 2 |
 | public_fade | 2-5 | -2.88 | 7 |
@@ -68,6 +68,8 @@ Lessons log: `data/lessons.md`
 
 | Date | League | Bet | Odds | Units | Result | Final | Units +/- |
 |---|---|---|---|---|---|---|---|
+| 2026-11-28 | NBA | Magic ML | -147 | 0.5 | WIN | Magic 116 - Wizards 91 | +0.34 |
+| 2026-11-28 | NBA | Nets +6.5 | -102 | 0.5 | WIN | Nets 118 - Hornets 116 | +0.49 |
 | 2026-11-24 | NBA | Wizards +10.5 | -105 | 0.5 | LOSS | Celtics 131 - Wizards 116 | -0.5 |
 | 2026-11-24 | NBA | Pistons -2.5 | -106 | 0.5 | WIN | Pistons 104 - Magic 86 | +0.472 |
 | 2026-11-22 | NFL | Saints +11.5 | -108 | 0.5 | WIN | Saints 13 - Bears 21 | +0.463 |
@@ -116,5 +118,3 @@ Lessons log: `data/lessons.md`
 | 2026-10-05 | UNL | Northern Ireland to win (3-way) | +150 | 1 | LOSS | GEO 0 - NIR 0 | -1.0 |
 | 2026-10-05 | MLB | Yankees ML | -128 | 1 | LOSS | NYY 2 - TB 5 | -1.0 |
 | 2026-10-05 | NFL | Falcons +2.5 | -110 | 1 | WIN | ATL 45 - NO 24 | +0.909 |
-| 2026-10-04 | NFL | Commanders +4.5 | -104 | 1 | LOSS | IND 30 - WAS 13 | -1.0 |
-| 2026-10-04 | MLB | Brewers ML | -142 | 1 | WIN | SD 3 - MIL 4 | +0.704 |
