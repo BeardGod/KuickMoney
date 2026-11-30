@@ -1354,5 +1354,50 @@
   "summary": "SportsLine Over >70%, Covers AI and SBR AI both project 43.",
   "units": 0.5,
   "win_probability": 0.55
+ },
+ {
+  "angles": [
+   "model_consensus"
+  ],
+  "book": "FanDuel",
+  "confidence": 0.55,
+  "date": "2026-11-29",
+  "game_id": "LAC@GSW",
+  "id": "2026-11-29:nba:LAC@GSW:moneyline:home",
+  "league": "nba",
+  "line": null,
+  "market": "moneyline",
+  "matchup": "Clippers at Warriors",
+  "odds": -138,
+  "result_units": null,
+  "selection": "Warriors ML",
+  "side": "home",
+  "status": "pending",
+  "summary": "Dimers 62.5% and Covers (GS by 3.2) above 58% implied.",
+  "units": 0.5,
+  "win_probability": 0.6
+ },
+ {
+  "angles": [
+   "model_consensus",
+   "home_dog"
+  ],
+  "book": "theScore Bet",
+  "confidence": 0.55,
+  "date": "2026-11-29",
+  "game_id": "MIN@SAC",
+  "id": "2026-11-29:nba:MIN@SAC:spread:home",
+  "league": "nba",
+  "line": 9.5,
+  "market": "spread",
+  "matchup": "Timberwolves at Kings",
+  "odds": -105,
+  "result_units": null,
+  "selection": "Kings +9.5",
+  "side": "home",
+  "status": "pending",
+  "summary": "Dimers 52.9% at +8.5 and Covers MIN by 7.7, both under 9.5.",
+  "units": 0.5,
+  "win_probability": 0.54
  }
 ]

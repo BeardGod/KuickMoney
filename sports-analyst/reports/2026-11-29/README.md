@@ -6,35 +6,36 @@
 
 | League | Matchup | Bet | Odds | Book | Units | Win % | Implied % | Conf |
 |---|---|---|---|---|---|---|---|---|
+| NBA | Clippers at Warriors | Warriors ML | -138 | FanDuel | 0.5 | 60.0 | 58.0 | 0.55 |
+| NBA | Timberwolves at Kings | Kings +9.5 | -105 | theScore Bet | 0.5 | 54.0 | 51.2 | 0.55 |
 | NFL | Jets at Dolphins | Dolphins +3.5 | -110 | DraftKings | 0.5 | 55.0 | 52.4 | 0.55 |
 | NFL | Jets at Dolphins | Over 40.5 | -110 | DraftKings | 0.5 | 55.0 | 52.4 | 0.55 |
 
 ## League reports
 
+- [NBA](nba.md) - 2 pick(s)
 - [NFL](nfl.md) - 2 pick(s)
 
 ## Track record
 
-Last 60 days overall: 31-22-1, +0.09 units, ROI 0.3%
+Last 60 days overall: 31-24-1, -0.91 units, ROI -2.6%
 - epl: 2-1-0, +0.62u, ROI 41.7%
 - ligue1: 0-1-0, -0.5u, ROI -100.0%
 - mlb: 1-1-0, -0.3u, ROI -14.8%
 - nba: 4-2-0, +0.73u, ROI 24.4%
 - ncaaf: 11-10-0, -2.1u, ROI -15.9%
-- nfl: 10-6-1, +0.96u, ROI 9.2%
+- nfl: 10-8-1, -0.04u, ROI -0.3%
 - ucl: 2-0-0, +0.87u, ROI 87.0%
 - unl: 1-1-0, -0.2u, ROI -10.0%
 - moneyline bets: 9-3-0, +2.38u, ROI 29.7%
-- spread bets: 20-16-1, +0.03u, ROI 0.2%
-- total bets: 2-3-0, -2.32u, ROI -61.8%
+- spread bets: 20-17-1, -0.47u, ROI -2.1%
+- total bets: 2-4-0, -2.82u, ROI -66.3%
 
-Calibration (53 graded): you predicted 55.1% on average, actual win rate 58.5%, Brier 0.243.
+Calibration (55 graded): you predicted 55.1% on average, actual win rate 56.4%, Brier 0.245.
 ADJUST: multiply your estimated edge over 50% by 1.2 (e.g. 56% becomes 57.2%).
 Closing line value (10 picks): beat the close 20.0% of the time, avg +0.2 points / +0.1% implied probability. Consistently negative CLV means the edge is not real, whatever the record says.
-Results by angle: big_dog 1-0 (+0.46u); form_gap 3-1 (+0.67u); home_dog 1-1 (-0.04u); injury_edge 13-5 (+3.85u); key_number 2-3 (-0.84u); low_scoring_script 0-2 (-2.0u); model_consensus 5-1 (+1.72u); model_disagreement 19-13 (+1.95u); pitching_mismatch 1-1 (-0.3u); public_fade 2-5 (-2.88u); qb_change 2-3 (-1.62u); sharp_move 6-5 (-0.05u); situational 2-2 (-0.12u)
+Results by angle: big_dog 1-0 (+0.46u); form_gap 3-1 (+0.67u); home_dog 1-2 (-0.54u); injury_edge 13-5 (+3.85u); key_number 2-3 (-0.84u); low_scoring_script 0-2 (-2.0u); model_consensus 5-3 (+0.72u); model_disagreement 19-13 (+1.95u); pitching_mismatch 1-1 (-0.3u); public_fade 2-5 (-2.88u); qb_change 2-3 (-1.62u); sharp_move 6-5 (-0.05u); situational 2-2 (-0.12u)
 Recent lessons:
-- **2026-11-01** `2026-10-31:ncaaf:MSST@TEX:spread:away`: Mississippi State +20.5 lost 31-3. Two models agreed the spread was inflated, but the dog's offense (backup QB vs the nation's top defense by EPA) scored 3 - the 'can the dog score?' check failed again, the same way Iowa State and the Chargers did. Do not override the backup-QB-dog rule because the injury is a month old; require evidence the backup offense can score against a top-10 defense.
-- **2026-11-02** `2026-11-01:nfl:NE@MIA:spread:home`: Dolphins +7 won (lost 24-19). Two AI projections inside the number + reverse line movement against 89% public money + the favorite missing its WR1 is the NFL template that keeps working (Bears -3, Dolphins +7). Owning the key number 7 mattered: a Patriots TD-margin win would have pushed.
 - **2026-11-02** `2026-11-01:nfl:LAC@LAR:spread:home`: Rams -6.5 won 24-9. Fading a dog whose offensive line can't protect (Chargers 31st in sacks allowed, S Derwin James out) with two models at 7.5-10 worked - the mirror image of the Chargers +7.5 loss. Laying 6.5 rather than 7 kept the key number on our side.
 - **2026-11-04** `2026-11-03:ncaaf:BUFF@M-OH:total:over`: Over 44.5 won (Buffalo 34-31 OT; 62 at the end of regulation). Two independent models (SportsLine 64% over, Dimers 46 projected) above the number beat the capper's 'two weak QBs, run-heavy under' narrative. First over bet: model agreement on totals can work; the losing total bets were unders bought below the opener.
 - **2026-11-08** `2026-11-07:ncaaf:IOWA@NW:moneyline:away`: Iowa ML +115 won 10-7 on a 53-yard FG with 14 seconds left. When every projection (Covers AI, Dimers, Predictem) plus Kalshi has a road dog winning outright, take the moneyline rather than +2.5 - the Tennessee lesson applied and paid.
@@ -48,3 +49,5 @@ Recent lessons:
 - **2026-11-24** `2026-11-24:nba:BOS@WAS:spread:home`: Wizards +10.5 lost 131-116: Tatum 41 off a 4-game skid. Fading a slumping elite team with a double-digit dog is risky; star bounce-back spots deserve respect.
 - **2026-11-28** `2026-11-28:nba:BKN@CHA:spread:away`: Nets +6.5 won outright 118-116 (led by 27). Two models under the number on a bad-vs-bad game held.
 - **2026-11-28** `2026-11-28:nba:ORL@WAS:moneyline:away`: Magic ML won 116-91. Thin-edge favorite ML with two models agreeing paid; keep stakes small.
+- **2026-11-29** `2026-11-29:nfl:NYJ@MIA:spread:home`: Dolphins +3.5 lost 23-12. Broke the backup-QB-dog rule: Kyle McCord (backup) was sacked 5x, threw 2 INTs. Model consensus does not override a backup QB dog with a weak OL; enforce the rule.
+- **2026-11-29** `2026-11-29:nfl:NYJ@MIA:total:over`: Over 40.5 lost (35 total). Overs with a backup QB on one side and a strong pass rush on the other are fragile; models overrated McCord's offense.

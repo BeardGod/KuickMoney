@@ -1,0 +1,51 @@
+{
+ "league": "nba",
+ "report_markdown": "# NBA 2026-11-29 (late games only; 6 PM tips already started)\n\n## Bets\n- Warriors ML vs Clippers (-138, 0.5u, 8:30 PM): Dimers 62.5%; Covers projection GS 109.9-106.8 (~61%). Implied 58%.\n- Kings +9.5 vs Timberwolves (-105, 0.5u, 9 PM): Dimers 52.9% at +8.5; Covers projection MIN 114.0-106.3 (7.7 pts).\n\n## Pass\n- Warriors -3.5: Dimers 52.1% but Covers margin 3.2 (under). Took the ML instead.\n",
+ "sources": [
+  {
+   "url": "https://www.dimers.com/nba/news/nba-best-bets-11-29-2026-ac",
+   "title": "Dimers NBA best bets 11/29/2026"
+  },
+  {
+   "url": "https://www.covers.com/picks/nba",
+   "title": "Covers NBA projections"
+  }
+ ],
+ "picks": [
+  {
+   "game_id": "LAC@GSW",
+   "matchup": "Clippers at Warriors",
+   "market": "moneyline",
+   "side": "home",
+   "selection": "Warriors ML",
+   "line": null,
+   "odds": -138,
+   "book": "FanDuel",
+   "win_probability": 0.6,
+   "units": 0.5,
+   "confidence": 0.55,
+   "summary": "Dimers 62.5% and Covers (GS by 3.2) above 58% implied.",
+   "angles": [
+    "model_consensus"
+   ]
+  },
+  {
+   "game_id": "MIN@SAC",
+   "matchup": "Timberwolves at Kings",
+   "market": "spread",
+   "side": "home",
+   "selection": "Kings +9.5",
+   "line": 9.5,
+   "odds": -105,
+   "book": "theScore Bet",
+   "win_probability": 0.54,
+   "units": 0.5,
+   "confidence": 0.55,
+   "summary": "Dimers 52.9% at +8.5 and Covers MIN by 7.7, both under 9.5.",
+   "angles": [
+    "model_consensus",
+    "home_dog"
+   ]
+  }
+ ]
+}
