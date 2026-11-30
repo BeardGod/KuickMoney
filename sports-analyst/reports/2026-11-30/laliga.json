@@ -1,0 +1,38 @@
+{
+ "league": "laliga",
+ "report_markdown": "## Slate overview\nEspanyol vs. Getafe, Monday 30 Nov, 20:00 CET (2:00 PM ET), RCDE Stadium. Espanyol are about 2.06-2.10 to win. Under 2.5 goals is about 1.61 ([Football Faithful](https://thefootballfaithful.com/espanyol-vs-getafe-prediction-betting-tips-30-11-2026/), [Sportsgambler](https://www.sportsgambler.com/betting-tips/football/espanyol-vs-getafe-prediction-lineups-odds-2026-11-30/)).\n\n**What the feedback loop says:**\n- Edge factor 1.19 (calibration is now close: 56.1% actual vs. 55.1% predicted over 57 bets).\n- Injury edges are 13-5, totals are 2-4, and form gaps are 3-1.\n- Lesson (Oct 5, Northern Ireland 0-0): in low-scoring soccer matchups a draw is a real risk, so keep the stake small.\n\n## Best bets\n\n### Espanyol to win (3-way) 2.08 / +108 - 0.5 units\n- **Win probability 53% (54.6% after the edge factor) vs. 48.1% implied.**\n- **Getafe are in freefall away from home.** They've lost four straight across all competitions without scoring and have no away league points this season ([Football Faithful](https://thefootballfaithful.com/espanyol-vs-getafe-prediction-betting-tips-30-11-2026/)).\n- **Getafe are missing attackers.** Christantus Uche and Juanmi are out, and Abqar, Boselli and Carvajal face late fitness tests ([The Stats Zone](https://www.thestatszone.com/espanyol-vs-getafe-preview-team-news-prediction-241634)).\n- **Espanyol are solid at the back:** three straight clean sheets and unbeaten in four league matches. They are missing Kike Garcia, Calatrava, Urko Gonzalez and the suspended Riedel.\n- **Why only half a unit:** 5 of Espanyol's last 7 went under 2.5 goals, and previews cluster at 1-0. A 0-0 draw loses this bet. If your book offers Espanyol draw-no-bet at about 1.50 or better, that's a reasonable alternative.\n\n## Leans & passes\n- **Under 2.5 (1.61):** pass. Totals are 2-4 for us, and 62% implied leaves little edge.\n\n## Risks\n- Late fitness tests on both sides. Check lineups an hour before kickoff.",
+ "sources": [
+  {
+   "url": "https://thefootballfaithful.com/espanyol-vs-getafe-prediction-betting-tips-30-11-2026/",
+   "title": "Football Faithful - Espanyol vs Getafe"
+  },
+  {
+   "url": "https://www.sportsgambler.com/betting-tips/football/espanyol-vs-getafe-prediction-lineups-odds-2026-11-30/",
+   "title": "Sportsgambler - Espanyol vs Getafe"
+  },
+  {
+   "url": "https://www.thestatszone.com/espanyol-vs-getafe-preview-team-news-prediction-241634",
+   "title": "The Stats Zone - team news"
+  }
+ ],
+ "picks": [
+  {
+   "game_id": "GET@ESP",
+   "matchup": "Getafe @ Espanyol",
+   "market": "moneyline",
+   "side": "home",
+   "selection": "Espanyol to win (3-way)",
+   "line": null,
+   "odds": 108,
+   "book": "best available",
+   "win_probability": 0.546,
+   "units": 0.5,
+   "confidence": 2,
+   "summary": "Getafe 4 straight losses without scoring, no away points, missing Uche and Juanmi; Espanyol 3 clean sheets.",
+   "angles": [
+    "form_gap",
+    "injury_edge"
+   ]
+  }
+ ]
+}
