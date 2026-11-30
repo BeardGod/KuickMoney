@@ -56,3 +56,5 @@ Short post-mortems written after picks are graded. The analyst reads the most re
 - **2026-11-24** `2026-11-24:nba:BOS@WAS:spread:home`: Wizards +10.5 lost 131-116: Tatum 41 off a 4-game skid. Fading a slumping elite team with a double-digit dog is risky; star bounce-back spots deserve respect.
 - **2026-11-28** `2026-11-28:nba:BKN@CHA:spread:away`: Nets +6.5 won outright 118-116 (led by 27). Two models under the number on a bad-vs-bad game held.
 - **2026-11-28** `2026-11-28:nba:ORL@WAS:moneyline:away`: Magic ML won 116-91. Thin-edge favorite ML with two models agreeing paid; keep stakes small.
+- **2026-11-29** `2026-11-29:nfl:NYJ@MIA:spread:home`: Dolphins +3.5 lost 23-12. Broke the backup-QB-dog rule: Kyle McCord (backup) was sacked 5x, threw 2 INTs. Model consensus does not override a backup QB dog with a weak OL; enforce the rule.
+- **2026-11-29** `2026-11-29:nfl:NYJ@MIA:total:over`: Over 40.5 lost (35 total). Overs with a backup QB on one side and a strong pass rush on the other are fragile; models overrated McCord's offense.
