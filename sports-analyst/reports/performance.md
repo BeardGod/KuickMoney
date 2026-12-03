@@ -4,13 +4,14 @@
 
 | | Record | Units | ROI | Bets |
 |---|---|---|---|---|
-| All | 32-25-1 | -1.05 | -2.9% | 58 |
+| All | 32-26-1 | -1.55 | -4.3% | 59 |
 
 ## By league
 
 | | Record | Units | ROI | Bets |
 |---|---|---|---|---|
 | epl | 2-1-0 | +0.62 | 41.7% | 3 |
+| laliga | 0-1-0 | -0.5 | -100.0% | 1 |
 | ligue1 | 0-1-0 | -0.5 | -100.0% | 1 |
 | mlb | 1-1-0 | -0.3 | -14.8% | 2 |
 | nba | 5-3-0 | +0.59 | 14.9% | 8 |
@@ -23,11 +24,11 @@
 
 | | Record | Units | ROI | Bets |
 |---|---|---|---|---|
-| moneyline | 10-3-0 | +2.74 | 32.2% | 13 |
+| moneyline | 10-4-0 | +2.24 | 24.9% | 14 |
 | spread | 20-18-1 | -0.97 | -4.2% | 39 |
 | total | 2-4-0 | -2.82 | -66.3% | 6 |
 
-Pending picks: 1
+Pending picks: 0
 
 ## Closing line value
 
@@ -35,12 +36,12 @@ Beat the closing line on **20.0%** of 10 picks; average +0.2 points and +0.1% im
 
 ## Calibration
 
-Predicted 55.1% vs. actual 56.1% over 57 bets (Brier 0.244). Edge factor: **1.19** (the analyst scales its estimated edge by this).
+Predicted 55.1% vs. actual 55.2% over 58 bets (Brier 0.245). Edge factor: **1.01** (the analyst scales its estimated edge by this).
 
 | Predicted range | Bets | Avg predicted | Actual win rate |
 |---|---|---|---|
 | 0%-50% | 2 | 46.0% | 0.0% |
-| 50%-55% | 21 | 53.6% | 61.9% |
+| 50%-55% | 22 | 53.7% | 59.1% |
 | 55%-60% | 29 | 56.0% | 51.7% |
 | 60%-65% | 5 | 60.4% | 80.0% |
 
@@ -49,9 +50,9 @@ Predicted 55.1% vs. actual 56.1% over 57 bets (Brier 0.244). Edge factor: **1.19
 | Angle | Record | Units | Bets |
 |---|---|---|---|
 | big_dog | 1-0 | +0.46 | 1 |
-| form_gap | 3-1 | +0.67 | 4 |
+| form_gap | 3-2 | +0.17 | 5 |
 | home_dog | 1-3 | -1.04 | 4 |
-| injury_edge | 13-5 | +3.85 | 19 |
+| injury_edge | 13-6 | +3.35 | 20 |
 | key_number | 2-3 | -0.84 | 5 |
 | low_scoring_script | 0-2 | -2.0 | 2 |
 | model_consensus | 6-4 | +0.58 | 10 |
@@ -68,6 +69,7 @@ Lessons log: `data/lessons.md`
 
 | Date | League | Bet | Odds | Units | Result | Final | Units +/- |
 |---|---|---|---|---|---|---|---|
+| 2026-11-30 | LALIGA | Espanyol to win (3-way) | +108 | 0.5 | LOSS | GET 0 - ESP 0 | -0.5 |
 | 2026-11-29 | NBA | Kings +9.5 | -105 | 0.5 | LOSS | MIN 116 - SAC 98 | -0.5 |
 | 2026-11-29 | NBA | Warriors ML | -138 | 0.5 | WIN | LAC 103 - GSW 105 | +0.362 |
 | 2026-11-29 | NFL | Over 40.5 | -110 | 0.5 | LOSS | Jets 23 - Dolphins 12 | -0.5 |
@@ -117,4 +119,3 @@ Lessons log: `data/lessons.md`
 | 2026-10-08 | NCAAF | Arkansas State ML | -105 | 0.5 | LOSS | USA 56 - ARST 49 | -0.5 |
 | 2026-10-08 | NCAAF | Under 60.5 | -110 | 1.0 | LOSS | USA 56 - ARST 49 | -1.0 |
 | 2026-10-07 | NCAAF | Kennesaw State +3 | -110 | 0.5 | WIN | JXST 27 - KSU 26 | +0.455 |
-| 2026-10-06 | NCAAF | Under 49.5 | -110 | 1 | LOSS | USM 34 - TROY 55 | -1.0 |
