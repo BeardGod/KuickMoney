@@ -1,0 +1,19 @@
+{
+ "league": "laliga",
+ "report_markdown": "## Slate overview\n**Alav\u00e9s vs. Espanyol:** Alav\u00e9s about 1.95-2.00, draw about 3.50, Espanyol about 4.00 ([Dimers](https://www.dimers.com/la-liga/news/alaves-vs-espanyol-prediction-12-04-2026-ac)).\n\n**Feedback loop:** edge factor 1.01 (calibration on target over 58 bets). Moneylines are 10-4, injury edges 13-6, totals 2-4 and public fades 2-5. Bets need at least 3 points of edge.\n\n## Best bets\n_No bets._ The models are within a few points of the market on every game we checked.\n\n## Leans & passes\n- **Alav\u00e9s:** pass. The models (Dimers 46.9%, OddAlerts 48.7%, Statz 49%, BetMines 41%) are all below the roughly 50-51% implied. If anything, the favorite is slightly overpriced.\n- **Espanyol (about 4.00, 25% implied) and the draw (about 3.50, 28.6%):** the models give Espanyol 23-26.7% and the draw 26-28%, so neither has an edge. Lesson applied (Nov 30 and Oct 5): no three-way win bets in matchups where both sides score little.\n\n## Risks\n- Lines and injuries came from search snippets. Page fetches are blocked in this environment.",
+ "sources": [
+  {
+   "url": "https://www.dimers.com/la-liga/news/alaves-vs-espanyol-prediction-12-04-2026-ac",
+   "title": "Dimers - Alaves vs Espanyol"
+  },
+  {
+   "url": "https://www.oddalerts.com/simulations/deportivo-alaves-vs-espanyol-prediction/420654570",
+   "title": "OddAlerts - simulations"
+  },
+  {
+   "url": "https://statz.ai/news/19732602-alaves-vs-espanyol-predictions-betting-tips",
+   "title": "Statz - Alaves vs Espanyol"
+  }
+ ],
+ "picks": []
+}

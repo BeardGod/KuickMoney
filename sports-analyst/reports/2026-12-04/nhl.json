@@ -1,0 +1,15 @@
+{
+ "league": "nhl",
+ "report_markdown": "## Slate overview\nPriced games found: Blues (-275) at Blackhawks, Islanders (-178) at Sharks, Sabres (-210) at Canucks, Ducks (-192) at Kraken ([Bleacher Nation](https://www.bleachernation.com/picks/2026/12/04/blues-vs-blackhawks-nhl-best-bets-odds-prediction-and-pick-dec-4/)).\n\n**Feedback loop:** edge factor 1.01 (calibration on target over 58 bets). Moneylines are 10-4, injury edges 13-6, totals 2-4 and public fades 2-5. Bets need at least 3 points of edge.\n\n## Best bets\n_No bets._ The models are within a few points of the market on every game we checked.\n\n## Leans & passes\n- **Pass on all.** The available model output is mostly totals (our totals record is 2-4) and props. Goalie starts aren't officially confirmed, and Chicago's backup Commesso is only projected to start.\n\n## Risks\n- Lines and injuries came from search snippets. Page fetches are blocked in this environment.",
+ "sources": [
+  {
+   "url": "https://www.bleachernation.com/picks/2026/12/04/blues-vs-blackhawks-nhl-best-bets-odds-prediction-and-pick-dec-4/",
+   "title": "Bleacher Nation - Blues vs Blackhawks"
+  },
+  {
+   "url": "https://hockeconomics.substack.com/p/nhl-picks-today-friday-december-4",
+   "title": "Hockeconomics - Friday picks"
+  }
+ ],
+ "picks": []
+}

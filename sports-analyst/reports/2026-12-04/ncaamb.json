@@ -1,0 +1,19 @@
+{
+ "league": "ncaamb",
+ "report_markdown": "## Slate overview\nHeadliner: **No. 16 UConn vs. No. 4 Illinois** at the United Center in Chicago (7 PM ET, Final Four rematch): Illinois -4.5 (-118), moneyline about -205 / +168 ([SI](https://www.si.com/betting/uconn-vs-illinois-prediction-and-odds-for-college-basketball-on-friday-dec-4-2026)). Also Harvard at Duke (-32.5), Kansas State vs. Seton Hall (SHU -9.5), Sam Houston at Rice and Grambling vs. Tennessee State.\n\n**Feedback loop:** edge factor 1.01 (calibration on target over 58 bets). Moneylines are 10-4, injury edges 13-6, totals 2-4 and public fades 2-5. Bets need at least 3 points of edge.\n\n## Best bets\n_No bets._ The models are within a few points of the market on every game we checked.\n\n## Leans & passes\n- **KenPom could not be checked.** kenpom.com is blocked here. Searches turned up only rank fragments (UConn's tempo rank about 305-317, Illinois's 5-100 depending on the source, and an older piece with Illinois 13th and UConn 15th overall) and no AdjO/AdjD/AdjT values, so the `kenpom` projection couldn't run ([SI](https://www.si.com/college/illinois/basketball/kenpom-bart-torvik-favor-team-illinois-uconn-preview)). Per the playbook, no college basketball bets.\n- **Illinois -4.5:** lean only. Action Network backs it, and the game is effectively near home for Illinois. It's still early season, when ratings lean on preseason priors.\n- **Rice +1.5 and Tennessee State -6.5:** Dimers flags both, but there's no KenPom check and no second model. Pass.\n\n## Risks\n- Lines and injuries came from search snippets. Page fetches are blocked in this environment.",
+ "sources": [
+  {
+   "url": "https://www.si.com/betting/uconn-vs-illinois-prediction-and-odds-for-college-basketball-on-friday-dec-4-2026",
+   "title": "SI - UConn vs Illinois"
+  },
+  {
+   "url": "https://www.si.com/college/illinois/basketball/kenpom-bart-torvik-favor-team-illinois-uconn-preview",
+   "title": "SI - KenPom/Torvik on Illinois vs UConn"
+  },
+  {
+   "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-04-2026-ac",
+   "title": "Dimers - CBB best bets"
+  }
+ ],
+ "picks": []
+}

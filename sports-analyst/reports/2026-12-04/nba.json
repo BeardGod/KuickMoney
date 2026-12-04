@@ -1,0 +1,23 @@
+{
+ "league": "nba",
+ "report_markdown": "## Slate overview\nNBA Cup quarterfinals: **76ers at Hawks** (7 PM ET, Prime): PHI -1.5 (-114), moneyline -117, total 227.5. **Spurs at Mavericks** (9:30 PM): Dallas +8.5, total 224.5-225 ([SI](https://si.com/betting/76ers-vs-hawks-prediction-odds-and-best-prop-bets-for-nba-cup-quarterfinals-01m8zd6kyzqt), [Dimers](https://www.dimers.com/nba/news/nba-best-bets-12-04-2026-ac)).\n\n**Feedback loop:** edge factor 1.01 (calibration on target over 58 bets). Moneylines are 10-4, injury edges 13-6, totals 2-4 and public fades 2-5. Bets need at least 3 points of edge.\n\n## Best bets\n_No bets._ The models are within a few points of the market on every game we checked.\n\n## Leans & passes\n- **76ers ML -117:** pass. The models average about the price (53.9% implied): Dimers 58-61%, OPTIMAL 54%, Squawka 53%, Statz 51% and Pickswise 48% ([roundup sources](https://statz.ai/nba/news/philadelphia-76ers-vs-atlanta-hawks-prediction-picks-odds-december-4-2026)). Injuries are still settling. Philadelphia is without Jaylen Brown and Dean Wade, and Embiid and LeBron are expected back but listed questionable by SportsLine. Atlanta is without CJ McCollum and three reserves ([Northeast Times](https://northeasttimes.com/2026/12/03/sixers-injury-report-embiid-james-brown-wade-hawks-nba-cup-quarterfinal-december-2026/)). If both Embiid and LeBron are confirmed active and Philadelphia is still -120 or better, it's a small lean.\n- **Mavericks +8.5:** pass. Dimers shows only a 2.4% edge, below our threshold.\n\n## Risks\n- Lines and injuries came from search snippets. Page fetches are blocked in this environment.",
+ "sources": [
+  {
+   "url": "https://si.com/betting/76ers-vs-hawks-prediction-odds-and-best-prop-bets-for-nba-cup-quarterfinals-01m8zd6kyzqt",
+   "title": "SI - 76ers vs Hawks"
+  },
+  {
+   "url": "https://www.dimers.com/nba/news/nba-best-bets-12-04-2026-ac",
+   "title": "Dimers - NBA best bets Dec 4"
+  },
+  {
+   "url": "https://statz.ai/nba/news/philadelphia-76ers-vs-atlanta-hawks-prediction-picks-odds-december-4-2026",
+   "title": "Statz - 76ers vs Hawks"
+  },
+  {
+   "url": "https://northeasttimes.com/2026/12/03/sixers-injury-report-embiid-james-brown-wade-hawks-nba-cup-quarterfinal-december-2026/",
+   "title": "Northeast Times - Sixers injury report"
+  }
+ ],
+ "picks": []
+}
