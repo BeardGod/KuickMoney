@@ -1425,5 +1425,51 @@
   "summary": "Getafe 4 straight losses without scoring, no away points, missing Uche and Juanmi; Espanyol 3 clean sheets.",
   "units": 0.5,
   "win_probability": 0.546
+ },
+ {
+  "angles": [
+   "model_disagreement",
+   "key_number"
+  ],
+  "book": "best available (need +3.5)",
+  "confidence": 3,
+  "date": "2026-12-05",
+  "game_id": "WAKE@MIA",
+  "id": "2026-12-05:ncaaf:WAKE@MIA:spread:away",
+  "league": "ncaaf",
+  "line": 3.5,
+  "market": "spread",
+  "matchup": "Wake Forest Demon Deacons vs Miami Hurricanes (ACC Championship, Charlotte)",
+  "odds": -110,
+  "result_units": null,
+  "selection": "Wake Forest +3.5",
+  "side": "away",
+  "status": "pending",
+  "summary": "FPI, Action, BetMGM and Covers AI all have Miami by 3 or less; hook over the key number.",
+  "units": 1,
+  "win_probability": 0.56
+ },
+ {
+  "angles": [
+   "model_disagreement",
+   "injury_edge"
+  ],
+  "book": "best available (only -8 or better)",
+  "confidence": 3,
+  "date": "2026-12-05",
+  "game_id": "TEX@UGA",
+  "id": "2026-12-05:ncaaf:TEX@UGA:spread:home",
+  "league": "ncaaf",
+  "line": -7.5,
+  "market": "spread",
+  "matchup": "Texas Longhorns vs Georgia Bulldogs (SEC Championship, Atlanta)",
+  "odds": -110,
+  "result_units": null,
+  "selection": "Georgia -7.5",
+  "side": "home",
+  "status": "pending",
+  "summary": "SportsLine, Covers AI and Yahoo project Georgia by 10-11; Texas OL (35 sacks allowed) missing OT Goosby.",
+  "units": 1,
+  "win_probability": 0.57
  }
 ]
