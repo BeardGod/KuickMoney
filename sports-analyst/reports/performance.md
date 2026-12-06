@@ -4,7 +4,7 @@
 
 | | Record | Units | ROI | Bets |
 |---|---|---|---|---|
-| All | 32-26-1 | -1.55 | -4.3% | 59 |
+| All | 34-26-1 | +0.27 | 0.7% | 61 |
 
 ## By league
 
@@ -15,7 +15,7 @@
 | ligue1 | 0-1-0 | -0.5 | -100.0% | 1 |
 | mlb | 1-1-0 | -0.3 | -14.8% | 2 |
 | nba | 5-3-0 | +0.59 | 14.9% | 8 |
-| ncaaf | 11-10-0 | -2.1 | -15.9% | 21 |
+| ncaaf | 13-10-0 | -0.29 | -1.9% | 23 |
 | nfl | 10-8-1 | -0.04 | -0.3% | 19 |
 | ucl | 2-0-0 | +0.87 | 87.0% | 2 |
 | unl | 1-1-0 | -0.2 | -10.0% | 2 |
@@ -25,10 +25,10 @@
 | | Record | Units | ROI | Bets |
 |---|---|---|---|---|
 | moneyline | 10-4-0 | +2.24 | 24.9% | 14 |
-| spread | 20-18-1 | -0.97 | -4.2% | 39 |
+| spread | 22-18-1 | +0.85 | 3.4% | 41 |
 | total | 2-4-0 | -2.82 | -66.3% | 6 |
 
-Pending picks: 2
+Pending picks: 0
 
 ## Closing line value
 
@@ -36,13 +36,13 @@ Beat the closing line on **20.0%** of 10 picks; average +0.2 points and +0.1% im
 
 ## Calibration
 
-Predicted 55.1% vs. actual 55.2% over 58 bets (Brier 0.245). Edge factor: **1.01** (the analyst scales its estimated edge by this).
+Predicted 55.2% vs. actual 56.7% over 60 bets (Brier 0.243). Edge factor: **1.2** (the analyst scales its estimated edge by this).
 
 | Predicted range | Bets | Avg predicted | Actual win rate |
 |---|---|---|---|
 | 0%-50% | 2 | 46.0% | 0.0% |
 | 50%-55% | 22 | 53.7% | 59.1% |
-| 55%-60% | 29 | 56.0% | 51.7% |
+| 55%-60% | 31 | 56.0% | 54.8% |
 | 60%-65% | 5 | 60.4% | 80.0% |
 
 ## By angle
@@ -52,11 +52,11 @@ Predicted 55.1% vs. actual 55.2% over 58 bets (Brier 0.245). Edge factor: **1.01
 | big_dog | 1-0 | +0.46 | 1 |
 | form_gap | 3-2 | +0.17 | 5 |
 | home_dog | 1-3 | -1.04 | 4 |
-| injury_edge | 13-6 | +3.35 | 20 |
-| key_number | 2-3 | -0.84 | 5 |
+| injury_edge | 14-6 | +4.25 | 21 |
+| key_number | 3-3 | +0.07 | 6 |
 | low_scoring_script | 0-2 | -2.0 | 2 |
 | model_consensus | 6-4 | +0.58 | 10 |
-| model_disagreement | 19-13 | +1.95 | 33 |
+| model_disagreement | 21-13 | +3.76 | 35 |
 | pitching_mismatch | 1-1 | -0.3 | 2 |
 | public_fade | 2-5 | -2.88 | 7 |
 | qb_change | 2-3 | -1.62 | 5 |
@@ -69,6 +69,8 @@ Lessons log: `data/lessons.md`
 
 | Date | League | Bet | Odds | Units | Result | Final | Units +/- |
 |---|---|---|---|---|---|---|---|
+| 2026-12-05 | NCAAF | Georgia -7.5 | -110 | 1 | WIN | TEX 17 - UGA 34 | +0.909 |
+| 2026-12-05 | NCAAF | Wake Forest +3.5 | -110 | 1 | WIN | WAKE 34 - MIA 31 | +0.909 |
 | 2026-11-30 | LALIGA | Espanyol to win (3-way) | +108 | 0.5 | LOSS | GET 0 - ESP 0 | -0.5 |
 | 2026-11-29 | NBA | Kings +9.5 | -105 | 0.5 | LOSS | MIN 116 - SAC 98 | -0.5 |
 | 2026-11-29 | NBA | Warriors ML | -138 | 0.5 | WIN | LAC 103 - GSW 105 | +0.362 |
@@ -117,5 +119,3 @@ Lessons log: `data/lessons.md`
 | 2026-10-09 | NCAAF | Iowa State +10.5 | -115 | 1 | LOSS | ISU 10 - BYU 24 | -1.0 |
 | 2026-10-08 | NCAAF | Western Kentucky ML | -118 | 0.5 | WIN | MOST 13 - WKU 34 | +0.424 |
 | 2026-10-08 | NCAAF | Arkansas State ML | -105 | 0.5 | LOSS | USA 56 - ARST 49 | -0.5 |
-| 2026-10-08 | NCAAF | Under 60.5 | -110 | 1.0 | LOSS | USA 56 - ARST 49 | -1.0 |
-| 2026-10-07 | NCAAF | Kennesaw State +3 | -110 | 0.5 | WIN | JXST 27 - KSU 26 | +0.455 |

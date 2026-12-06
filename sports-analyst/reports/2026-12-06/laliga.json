@@ -1,0 +1,15 @@
+{
+ "league": "laliga",
+ "report_markdown": "## Slate overview\nSunday includes **Atl\u00e9tico Madrid vs. Real Betis** and **Athletic Bilbao vs. Real Madrid** ([Bets.co.za](https://www.bets.co.za/soccer/spanish-la-liga/la-liga-predictions-6-december-2026-20261204-0021/)).\n\n**Feedback loop:** edge factor 1.2. Last 60 days: 30-21-1, +1.97u. Model disagreement is 21-13 and injury edges 14-6. Bets need at least 3 points of edge, and model edges need a second model or a concrete news reason.\n\n## Best bets\n_No bets._ Where we found more than one model, they averaged out close to the market price. Every edge we found came from a single model.\n\n## Leans & passes\n- **Pass.** We found no model probabilities or verified prices. Sporting Life itself is cautious about backing odds-on Atl\u00e9tico ([Sporting Life](https://www.sportinglife.com/football/news/sunday-best-bets-la-liga-ligue-1-and-serie-a-tips-for-6-december-2026/235860)).\n\n## Risks\n- Lines and injuries came from search snippets. Several NFL sources mixed in prior seasons' injury news, so only same-week reports were used.",
+ "sources": [
+  {
+   "url": "https://www.bets.co.za/soccer/spanish-la-liga/la-liga-predictions-6-december-2026-20261204-0021/",
+   "title": "Bets.co.za - La Liga Round 15"
+  },
+  {
+   "url": "https://www.sportinglife.com/football/news/sunday-best-bets-la-liga-ligue-1-and-serie-a-tips-for-6-december-2026/235860",
+   "title": "Sporting Life - Sunday tips"
+  }
+ ],
+ "picks": []
+}

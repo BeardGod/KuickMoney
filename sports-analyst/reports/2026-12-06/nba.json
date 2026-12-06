@@ -1,0 +1,23 @@
+{
+ "league": "nba",
+ "report_markdown": "## Slate overview\nThe games we could price: Magic at Cavaliers (6 PM, CLE -2.5/-3.5, ML -134/+114, total 222.5) \u00b7 Bucks at Jazz (UTA -3.5, ML -162/+136, total 229.5) \u00b7 Suns at Rockets \u00b7 Wizards at Knicks \u00b7 Nuggets at Kings ([Bleacher Report](https://bleacherreport.com/game/orlando-magic-vs-cleveland-cavaliers-2026-12-6-18-00), [Dimers](https://www.dimers.com/nba/news/nba-best-bets-12-06-2026-ac)).\n\n**Feedback loop:** edge factor 1.2. Last 60 days: 30-21-1, +1.97u. Model disagreement is 21-13 and injury edges 14-6. Bets need at least 3 points of edge, and model edges need a second model or a concrete news reason.\n\n## Best bets\n_No bets._ Where we found more than one model, they averaged out close to the market price. Every edge we found came from a single model.\n\n## Leans & passes\n- **Cavaliers ML -134:** pass. Dimers gives Cleveland 60.8% (it lists a 5.5-6.9% edge at -117), but at the current -134 (57.3%) the edge is about 3.5 points from one model. Evan Mobley is out and Jarrett Allen is questionable. Orlando is without Paolo Banchero and Jonathan Isaac. Projected scores (Squawka 115-110, Bettors Insider 112-110) are close to the spread ([Bettors Insider](https://bettorsinsider.com/nba/2026/12/06/magic-vs-cavaliers-prediction-orlando-covers-in-cleveland/)). If Allen plays and the price is -125 or better, it's a small lean.\n- **Jazz ML -162:** pass. numberFire has Utah at 60.3% and Dimers at 63.4%, which averages out to the 61.8% the price implies ([FanDuel Research](https://www.fanduel.com/research/nba-predictions-odds-12-6-2026)).\n- **Suns +9.5:** pass. Dimers' edge is only 2.5%.\n\n## Risks\n- Lines and injuries came from search snippets. Several NFL sources mixed in prior seasons' injury news, so only same-week reports were used.",
+ "sources": [
+  {
+   "url": "https://bleacherreport.com/game/orlando-magic-vs-cleveland-cavaliers-2026-12-6-18-00",
+   "title": "Bleacher Report - Magic at Cavaliers"
+  },
+  {
+   "url": "https://www.dimers.com/nba/news/nba-best-bets-12-06-2026-ac",
+   "title": "Dimers - NBA best bets Dec 6"
+  },
+  {
+   "url": "https://bettorsinsider.com/nba/2026/12/06/magic-vs-cavaliers-prediction-orlando-covers-in-cleveland/",
+   "title": "Bettors Insider - Magic vs Cavaliers"
+  },
+  {
+   "url": "https://www.fanduel.com/research/nba-predictions-odds-12-6-2026",
+   "title": "FanDuel Research - NBA predictions Dec 6"
+  }
+ ],
+ "picks": []
+}
