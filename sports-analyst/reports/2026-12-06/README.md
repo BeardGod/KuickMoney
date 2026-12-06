@@ -4,7 +4,9 @@
 
 ## All picks
 
-_No bets recommended._
+| League | Matchup | Bet | Odds | Book | Units | Win % | Implied % | Conf |
+|---|---|---|---|---|---|---|---|---|
+| NFL | Philadelphia Eagles @ Arizona Cardinals | Cardinals +4.5 | -110 | consensus (+4 or better) | 0.5 | 59.6 | 52.4 | 2 |
 
 ## League reports
 
@@ -12,7 +14,7 @@ _No bets recommended._
 - [La Liga](laliga.md) - 0 pick(s)
 - [Ligue 1](ligue1.md) - 0 pick(s)
 - [NBA](nba.md) - 0 pick(s)
-- [NFL](nfl.md) - 0 pick(s)
+- [NFL](nfl.md) - 1 pick(s)
 - [Serie A](seriea.md) - 0 pick(s)
 
 ## Track record

@@ -1473,5 +1473,27 @@
   "summary": "SportsLine, Covers AI and Yahoo project Georgia by 10-11; Texas OL (35 sacks allowed) missing OT Goosby.",
   "units": 1,
   "win_probability": 0.57
+ },
+ {
+  "angles": [
+   "model_disagreement"
+  ],
+  "book": "consensus (+4 or better)",
+  "confidence": 2,
+  "date": "2026-12-06",
+  "game_id": "PHI@ARI",
+  "id": "2026-12-06:nfl:PHI@ARI:spread:home",
+  "league": "nfl",
+  "line": 4.5,
+  "market": "spread",
+  "matchup": "Philadelphia Eagles @ Arizona Cardinals",
+  "odds": -110,
+  "result_units": null,
+  "selection": "Cardinals +4.5",
+  "side": "home",
+  "status": "pending",
+  "summary": "numberFire 60.6%, ESPN 61%, Statz 46% for PHI vs ~67% market; both teams on backup QBs, low 38.5 total.",
+  "units": 0.5,
+  "win_probability": 0.596
  }
 ]
