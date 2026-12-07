@@ -1481,6 +1481,7 @@
   "book": "consensus (+4 or better)",
   "confidence": 2,
   "date": "2026-12-06",
+  "final": "PHI 38 - ARI 39",
   "game_id": "PHI@ARI",
   "id": "2026-12-06:nfl:PHI@ARI:spread:home",
   "league": "nfl",
@@ -1488,12 +1489,34 @@
   "market": "spread",
   "matchup": "Philadelphia Eagles @ Arizona Cardinals",
   "odds": -110,
-  "result_units": null,
+  "result_units": 0.455,
   "selection": "Cardinals +4.5",
   "side": "home",
-  "status": "pending",
+  "status": "win",
   "summary": "numberFire 60.6%, ESPN 61%, Statz 46% for PHI vs ~67% market; both teams on backup QBs, low 38.5 total.",
   "units": 0.5,
   "win_probability": 0.596
+ },
+ {
+  "angles": [
+   "model_disagreement"
+  ],
+  "book": "consensus (+7 if available)",
+  "confidence": 3,
+  "date": "2026-12-07",
+  "game_id": "DAL@SEA",
+  "id": "2026-12-07:nfl:DAL@SEA:spread:away",
+  "league": "nfl",
+  "line": 6.5,
+  "market": "spread",
+  "matchup": "Dallas Cowboys @ Seattle Seahawks",
+  "odds": -110,
+  "result_units": null,
+  "selection": "Cowboys +6.5",
+  "side": "away",
+  "status": "pending",
+  "summary": "FPI 58.1%, numberFire 65.7%, Dimers 70% vs ~74% market; healthy Dak vs turnover-prone Darnold.",
+  "units": 1,
+  "win_probability": 0.608
  }
 ]
