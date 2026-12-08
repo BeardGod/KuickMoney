@@ -1,0 +1,43 @@
+{
+ "league": "ucl",
+ "report_markdown": "## Slate overview\nChampions League Matchday 6, Tuesday Dec 8. There are 9 matches: early kickoffs at 12:45 PM ET, the rest at 3:00 PM ET (8 PM UK) ([Rotowire](https://www.rotowire.com/soccer/article/champions-league-predictions-today-tuesday-dec-8-matchday-6-best-bets-picks-150467), [Covers](https://www.covers.com/soccer/champions-league-moneyline-picks-matchday-6-2026)).\n\n| Match | 1 / X / 2 (decimal) | Model / market view |\n|---|---|---|\n| Barcelona vs. Man City | 1.80-1.95 / 4.33-4.75 / 3.00-3.50 | Opta: BAR 48.2%, draw 22.4%, MCI 29.4% (another Opta run: 46.2/31.8); Kalshi BAR 50%, MCI 30% |\n| Aston Villa vs. PSG | 3.60 / 4.00-4.10 / 1.85-1.90 | Opta: PSG 49%, AVL 28.2%; Kalshi PSG 52% |\n| Man Utd vs. RB Leipzig | 2.00 / 4.20 / 3.20 | Kalshi draw 23% |\n| Roma vs. Sporting CP | 1.62 / 4.90 / 6.00 | Kalshi Sporting 15% |\n| Bayern vs. Slavia Prague | 1.17 / 7.50 / 15.00 | Kalshi Bayern 87% |\n| Villarreal vs. Sabah | 1.17 / 7.50 / 13.00 | Kalshi Villarreal 84% |\n| Viking vs. Feyenoord | 2.50 / 4.00 / 2.35 | Kalshi Viking 42% |\n| Napoli vs. Club Brugge | n/a | Kalshi draw 22% |\n| AEK Athens vs. Galatasaray | n/a | n/a |\n\nOdds from [Kings Top Tips](https://www.kingstoptips.co.uk/tips/champions-league), [Racing Post](https://www.racingpost.com/sport/football-tips/champions-league/barcelona-vs-man-city-predictions-team-news-odds-betting-tips-bet-builder-a2sCE0W9Y0qM/) and [The Football Faithful](https://thefootballfaithful.com/roma-vs-sporting-cp-prediction-odds-08-12-2026/). Opta figures are from [Opta Analyst](https://theanalyst.com/articles/uefa-champions-league-match-predictions-2026-27) via [Al Jazeera](https://www.aljazeera.com/sports/2026/12/7/barcelona-vs-man-city-champions-league-preview-team-news-predictions).\n\n**What the feedback loop says:**\n- Edge factor 1.2. We're 2-0 in the Champions League.\n- Lessons (Oct 5, Nov 30): in three-way soccer markets a draw beats a bet on either team, so only bet a win when the edge clearly covers draw risk.\n\n## Best bets\n_No bets._ On every match with an independent model, the model and the price agree within about 3 points.\n\n## Leans & passes\n- **Barcelona to win (about 1.85-1.95):** pass. Opta (46-48%) and Kalshi (50%) sit at or slightly below the 51-54% implied. Barcelona are without Lamine Yamal (muscle, out until the new year), Pedri (groin) and Frenkie de Jong. City are missing only Kova\u010di\u0107, but have won just 2 of their last 10 ([Goal](https://www.goal.com/en/news/barcelona-manchester-city-uefa-champions-league-preview/bltc914bd228dc747fd), [Racing Post](https://www.racingpost.com/sport/football-tips/champions-league/barcelona-vs-man-city-predictions-team-news-odds-betting-tips-bet-builder-a2sCE0W9Y0qM/)). If anything, Barcelona is slightly overpriced, but City (29-32% vs. about 29-33% implied) and the draw (22% vs. 21-23%) are fair too.\n- **PSG to win at Villa (about 1.85-1.90):** pass. Opta (49%) and Kalshi (52%) match the 52-54% implied, and Villa (28.2% vs. 27.8%) is priced to the model. PSG are without Kvaratskhelia and Dou\u00e9 (ACL) and Fabi\u00e1n Ruiz is doubtful. Villa are without Onana and Mings is doubtful ([Khel Now](https://khelnow.com/football/aston-villa-vs-psg-preview-champions-league-202612)).\n- **Roma vs. Sporting:** pass. Roma at 1.62 (61.7%) matches the market view.\n- **Viking vs. Feyenoord:** pass. Kalshi's 42% for Viking against 40% implied (2.50) is about 2 points, under our threshold.\n- **Man Utd vs. Leipzig, Napoli vs. Brugge, AEK vs. Galatasaray:** pass. We found no independent model.\n- **Bayern and Villarreal:** pass. Prices are too short (1.17), and handicap lines (Bayern -2.5, Villarreal -1.5) have no model support.\n- **Over 3.5 in Villa-PSG (+114) and Barcelona to win with both teams scoring (+165)** are popular tips, but they're totals/props with no model behind them. Pass.\n\n## Risks\n- Lineups come out an hour before kickoff. A Barcelona lineup without its stars, or rotation by City, could move these prices.\n- Prices came from snippets and vary by bookmaker.",
+ "sources": [
+  {
+   "url": "https://www.covers.com/soccer/champions-league-moneyline-picks-matchday-6-2026",
+   "title": "Covers - UCL Matchday 6 moneyline picks (Kalshi)"
+  },
+  {
+   "url": "https://www.rotowire.com/soccer/article/champions-league-predictions-today-tuesday-dec-8-matchday-6-best-bets-picks-150467",
+   "title": "Rotowire - Tuesday Matchday 6"
+  },
+  {
+   "url": "https://theanalyst.com/articles/uefa-champions-league-match-predictions-2026-27",
+   "title": "Opta Analyst - UCL match predictions"
+  },
+  {
+   "url": "https://www.aljazeera.com/sports/2026/12/7/barcelona-vs-man-city-champions-league-preview-team-news-predictions",
+   "title": "Al Jazeera - Barcelona vs Man City"
+  },
+  {
+   "url": "https://www.racingpost.com/sport/football-tips/champions-league/barcelona-vs-man-city-predictions-team-news-odds-betting-tips-bet-builder-a2sCE0W9Y0qM/",
+   "title": "Racing Post - Barcelona vs Man City"
+  },
+  {
+   "url": "https://www.goal.com/en/news/barcelona-manchester-city-uefa-champions-league-preview/bltc914bd228dc747fd",
+   "title": "Goal - Barcelona vs Man City preview"
+  },
+  {
+   "url": "https://khelnow.com/football/aston-villa-vs-psg-preview-champions-league-202612",
+   "title": "Khel Now - Aston Villa vs PSG"
+  },
+  {
+   "url": "https://thefootballfaithful.com/roma-vs-sporting-cp-prediction-odds-08-12-2026/",
+   "title": "Football Faithful - Roma vs Sporting"
+  },
+  {
+   "url": "https://www.kingstoptips.co.uk/tips/champions-league",
+   "title": "Kings Top Tips - UCL odds"
+  }
+ ],
+ "picks": []
+}
