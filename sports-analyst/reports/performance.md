@@ -4,7 +4,7 @@
 
 | | Record | Units | ROI | Bets |
 |---|---|---|---|---|
-| All | 35-26-1 | +0.73 | 1.9% | 62 |
+| All | 35-27-1 | -0.27 | -0.7% | 63 |
 
 ## By league
 
@@ -16,7 +16,7 @@
 | mlb | 1-1-0 | -0.3 | -14.8% | 2 |
 | nba | 5-3-0 | +0.59 | 14.9% | 8 |
 | ncaaf | 13-10-0 | -0.29 | -1.9% | 23 |
-| nfl | 11-8-1 | +0.42 | 3.5% | 20 |
+| nfl | 11-9-1 | -0.58 | -4.5% | 21 |
 | ucl | 2-0-0 | +0.87 | 87.0% | 2 |
 | unl | 1-1-0 | -0.2 | -10.0% | 2 |
 
@@ -25,10 +25,10 @@
 | | Record | Units | ROI | Bets |
 |---|---|---|---|---|
 | moneyline | 10-4-0 | +2.24 | 24.9% | 14 |
-| spread | 23-18-1 | +1.31 | 5.1% | 42 |
+| spread | 23-19-1 | +0.31 | 1.2% | 43 |
 | total | 2-4-0 | -2.82 | -66.3% | 6 |
 
-Pending picks: 1
+Pending picks: 0
 
 ## Closing line value
 
@@ -36,14 +36,14 @@ Beat the closing line on **20.0%** of 10 picks; average +0.2 points and +0.1% im
 
 ## Calibration
 
-Predicted 55.2% vs. actual 57.4% over 61 bets (Brier 0.242). Edge factor: **1.2** (the analyst scales its estimated edge by this).
+Predicted 55.3% vs. actual 56.5% over 62 bets (Brier 0.244). Edge factor: **1.2** (the analyst scales its estimated edge by this).
 
 | Predicted range | Bets | Avg predicted | Actual win rate |
 |---|---|---|---|
 | 0%-50% | 2 | 46.0% | 0.0% |
 | 50%-55% | 22 | 53.7% | 59.1% |
 | 55%-60% | 32 | 56.1% | 56.2% |
-| 60%-65% | 5 | 60.4% | 80.0% |
+| 60%-65% | 6 | 60.5% | 66.7% |
 
 ## By angle
 
@@ -56,7 +56,7 @@ Predicted 55.2% vs. actual 57.4% over 61 bets (Brier 0.242). Edge factor: **1.2*
 | key_number | 3-3 | +0.07 | 6 |
 | low_scoring_script | 0-2 | -2.0 | 2 |
 | model_consensus | 6-4 | +0.58 | 10 |
-| model_disagreement | 22-13 | +4.22 | 36 |
+| model_disagreement | 22-14 | +3.22 | 37 |
 | pitching_mismatch | 1-1 | -0.3 | 2 |
 | public_fade | 2-5 | -2.88 | 7 |
 | qb_change | 2-3 | -1.62 | 5 |
@@ -69,6 +69,7 @@ Lessons log: `data/lessons.md`
 
 | Date | League | Bet | Odds | Units | Result | Final | Units +/- |
 |---|---|---|---|---|---|---|---|
+| 2026-12-07 | NFL | Cowboys +6.5 | -110 | 1 | LOSS | DAL 10 - SEA 36 | -1.0 |
 | 2026-12-06 | NFL | Cardinals +4.5 | -110 | 0.5 | WIN | PHI 38 - ARI 39 | +0.455 |
 | 2026-12-05 | NCAAF | Georgia -7.5 | -110 | 1 | WIN | TEX 17 - UGA 34 | +0.909 |
 | 2026-12-05 | NCAAF | Wake Forest +3.5 | -110 | 1 | WIN | WAKE 34 - MIA 31 | +0.909 |
@@ -118,4 +119,3 @@ Lessons log: `data/lessons.md`
 | 2026-10-11 | NFL | Raiders +3.5 | -105 | 1.0 | LOSS | LV 17 - NE 45 | -1.0 |
 | 2026-10-09 | NCAAF | Florida State +4 | -108 | 0.5 | LOSS | FSU 20 - LOU 44 | -0.5 |
 | 2026-10-09 | NCAAF | Iowa State +10.5 | -115 | 1 | LOSS | ISU 10 - BYU 24 | -1.0 |
-| 2026-10-08 | NCAAF | Western Kentucky ML | -118 | 0.5 | WIN | MOST 13 - WKU 34 | +0.424 |

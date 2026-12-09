@@ -1,0 +1,43 @@
+{
+ "league": "ucl",
+ "report_markdown": "## Slate overview\nChampions League Matchday 6, Wednesday Dec 9 (most kickoffs at 3:00 PM ET / 8 PM UK). Probabilities from Opta ([Opta Analyst](https://theanalyst.com/articles/uefa-champions-league-match-predictions-2026-27)) and Kalshi ([Covers](https://www.covers.com/soccer/champions-league-moneyline-picks-matchday-6-2026), [Kalshi](https://kalshi.com/markets/kxuclgame/arsenal-vs-real-madrid/kxuclgame-26dec09arsrma)). Prices from [ESPN](https://www.espn.com/soccer/schedule/_/league/uefa.champions), [Action Network](https://www.actionnetwork.com/champions-game/inter-borussia-dortmund/297071) and [Racing Post](https://www.racingpost.com/sport/football-tips/champions-league/liverpool-vs-porto-predictions-team-news-odds-betting-tips-bet-builder-aH3DK6g8FoBk/).\n\n| Match | Price (favorite) | Opta | Kalshi | Gap |\n|---|---|---|---|---|\n| Arsenal vs. Real Madrid | ARS 2.20-2.25 (about 42% without margin) | ARS 43.0%, D 24.3%, RMA 32.7% | ARS 44%, RMA 34% | 1-2 points |\n| Liverpool vs. Porto | LIV about 1.50 (about 63-67%) | n/a | LIV 66% | about 0 |\n| PSV vs. Atl\u00e9tico | ATM -105 (about 49% without margin) | ATM 45.9%, PSV 30.5% | n/a | Atl\u00e9tico slightly overpriced |\n| Slovan vs. Shakhtar | SHA -155 (about 58% without margin) | SHA 55.9%, SLO 21.2% | n/a | -2 |\n| LASK vs. Fenerbah\u00e7e | FEN +135 (about 40% without margin) | FEN 40.1%, LASK 34.8% | n/a | about 0 |\n| Dortmund vs. Inter | BVB +150 / INT -190 | n/a | BVB 40% | about 0 |\n| Betis vs. Como | n/a | COM 39.6%, BET 35.7% | COM 41% | no verified price |\n| Lens vs. Bod\u00f8/Glimt | n/a | LEN 40.9%, BOD 35.3% | LEN 42%, BOD 35% | no verified price |\n| Stuttgart vs. Lille | n/a | STU 51.5% | STU 53% | no verified price |\n\n**What the feedback loop says:**\n- Edge factor 1.2.\n- New lesson from the Cowboys loss (Dec 7): when one model is far from the rest, drop it rather than averaging it in.\n- Soccer lesson: in three-way markets, a draw beats a bet on either team.\n\n## Best bets\n_No bets._ Every match we could price is within about 3 points of the models.\n\n## Leans & passes\n- **Arsenal vs. Real Madrid:** pass. Arsenal is about 42% against Opta's 43% and Kalshi's 44%. Arsenal are missing Saka and Zubimendi, and \u00d8degaard is ill. Real Madrid are without Rodrygo and Asencio, and Mbapp\u00e9 is reported both as fully trained and as a doubt (thigh) ([ESPN](https://www.espn.com/soccer/story/_/id/50712308/arsenal-vs-real-madrid-channel-how-watch-uk-kickoff-live-stream-team-news-referee-predicted-lineups), [The False 9](https://thefalse9.com/2026/12/arsenal-vs-real-madrid-lineups-team-news-odegaard-mbappe-9-december.html)). If Mbapp\u00e9 is ruled out, the Real Madrid side gets weaker, but our models don't price that.\n- **Liverpool vs. Porto:** pass. The market and Kalshi agree at about 63-66%. Liverpool are coming off a 3-0 loss at Chelsea, are without Gravenberch and Ekitike, have Gakpo and Frimpong as doubts, and may rotate. Porto are without striker Santiago Gim\u00e9nez ([Rotowire](https://www.rotowire.com/soccer/article/liverpool-vs-porto-prediction-predicted-lineups-team-news-150547)). Porto at 6.00 is a lean only; we found no model above 17%.\n- **PSV vs. Atl\u00e9tico:** pass. If anything Atl\u00e9tico is overpriced, but PSV's 30.5% from Opta has no verified price to compare against.\n- **Betis vs. Como, Lens vs. Bod\u00f8, Stuttgart vs. Lille:** pass. Opta and Kalshi agree with each other, and we found no bookmaker prices to test them against. Predictlix calls Como +EV at 44.4%, but that's one model.\n- **Props and totals** (Betis-Como over 2.5 and both teams to score, Dortmund-Inter under 3.5): pass.\n\n## Risks\n- Lineups come out about an hour before kickoff. Mbapp\u00e9's status and Liverpool's rotation are the main swing factors.\n- Prices came from snippets.",
+ "sources": [
+  {
+   "url": "https://theanalyst.com/articles/uefa-champions-league-match-predictions-2026-27",
+   "title": "Opta Analyst - UCL match predictions"
+  },
+  {
+   "url": "https://www.covers.com/soccer/champions-league-moneyline-picks-matchday-6-2026",
+   "title": "Covers - UCL Matchday 6 (Kalshi)"
+  },
+  {
+   "url": "https://kalshi.com/markets/kxuclgame/arsenal-vs-real-madrid/kxuclgame-26dec09arsrma",
+   "title": "Kalshi - Arsenal vs Real Madrid"
+  },
+  {
+   "url": "https://www.espn.com/soccer/schedule/_/league/uefa.champions",
+   "title": "ESPN - UCL schedule and odds"
+  },
+  {
+   "url": "https://www.actionnetwork.com/champions-game/inter-borussia-dortmund/297071",
+   "title": "Action Network - Dortmund vs Inter odds"
+  },
+  {
+   "url": "https://www.racingpost.com/sport/football-tips/champions-league/liverpool-vs-porto-predictions-team-news-odds-betting-tips-bet-builder-aH3DK6g8FoBk/",
+   "title": "Racing Post - Liverpool vs Porto"
+  },
+  {
+   "url": "https://www.rotowire.com/soccer/article/liverpool-vs-porto-prediction-predicted-lineups-team-news-150547",
+   "title": "Rotowire - Liverpool vs Porto team news"
+  },
+  {
+   "url": "https://www.espn.com/soccer/story/_/id/50712308/arsenal-vs-real-madrid-channel-how-watch-uk-kickoff-live-stream-team-news-referee-predicted-lineups",
+   "title": "ESPN - Arsenal vs Real Madrid team news"
+  },
+  {
+   "url": "https://thefalse9.com/2026/12/arsenal-vs-real-madrid-lineups-team-news-odegaard-mbappe-9-december.html",
+   "title": "The False 9 - Odegaard ill, Mbappe doubt"
+  }
+ ],
+ "picks": []
+}
