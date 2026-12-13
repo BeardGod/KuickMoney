@@ -28,7 +28,7 @@
 | spread | 23-19-1 | +0.31 | 1.2% | 43 |
 | total | 2-4-0 | -2.82 | -66.3% | 6 |
 
-Pending picks: 0
+Pending picks: 2
 
 ## Closing line value
 

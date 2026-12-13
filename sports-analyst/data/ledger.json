@@ -1519,5 +1519,51 @@
   "summary": "FPI 58.1%, numberFire 65.7%, Dimers 70% vs ~74% market; healthy Dak vs turnover-prone Darnold.",
   "units": 1,
   "win_probability": 0.608
+ },
+ {
+  "angles": [
+   "model_disagreement",
+   "key_number"
+  ],
+  "book": "DraftKings (+3 only)",
+  "confidence": 3,
+  "date": "2026-12-13",
+  "game_id": "DEN@NYJ",
+  "id": "2026-12-13:nfl:DEN@NYJ:spread:home",
+  "league": "nfl",
+  "line": 3,
+  "market": "spread",
+  "matchup": "Denver Broncos @ New York Jets",
+  "odds": -114,
+  "result_units": null,
+  "selection": "Jets +3",
+  "side": "home",
+  "status": "pending",
+  "summary": "numberFire 53.4%, BetMGM 52.7%, Dimers 56.9% for DEN vs ~59% market; +3 on the key number in a 41.5 total.",
+  "units": 1,
+  "win_probability": 0.596
+ },
+ {
+  "angles": [
+   "model_disagreement",
+   "sharp_move"
+  ],
+  "book": "best available (+3 only)",
+  "confidence": 2,
+  "date": "2026-12-13",
+  "game_id": "LAC@LV",
+  "id": "2026-12-13:nfl:LAC@LV:spread:away",
+  "league": "nfl",
+  "line": 3,
+  "market": "spread",
+  "matchup": "Los Angeles Chargers @ Las Vegas Raiders",
+  "odds": -110,
+  "result_units": null,
+  "selection": "Chargers +3",
+  "side": "away",
+  "status": "pending",
+  "summary": "Statz LV by 1, Alphr LAC 52%, SportsLine LAC cover; line moved from LV -4 to -2.5.",
+  "units": 0.5,
+  "win_probability": 0.584
  }
 ]

@@ -1,0 +1,88 @@
+{
+ "league": "nfl",
+ "report_markdown": "## Slate overview\nWeek 14, Sunday Dec 13. All 13 games reviewed. Lines (they vary by book; [CBS](https://www.cbssports.com/betting/news/week-14-nfl-betting-odds-lines-totals-spreads/), [Sharp Football](https://www.sharpfootballanalysis.com/betting/nfl-odds-picks-predictions/)):\n- Dolphins at Bears CHI -15.5/-17.5 (40.5)\n- Titans at Lions DET -10 (54)\n- Chiefs at Bengals KC -2.5 (47.5)\n- Rams at 49ers SF -5.5/-6 (46.5)\n- Falcons at Browns CLE -3/-3.5 (36.5)\n- Bucs at Ravens BAL -2.5 (43.5)\n- Saints at Panthers CAR -5.5 (45.5)\n- Texans at Commanders HOU -3/-3.5 (45)\n- Broncos at Jets DEN -2.5/-3 (41.5)\n- Colts at Eagles PHI -2.5/-3 (42)\n- Chargers at Raiders LV -2.5/-3.5 (43.5)\n- Giants at Seahawks SEA -7.5 (40.5)\n- Bills at Packers (SNF) BUF -2.5 (50.5)\n\n**QB news:** Atlanta (Penix out, likely IR, Andy Dalton starts), New Orleans (Shough out, Rattler starts), New England (Maye out). Miami's Malik Willis is listed both as out (groin) and as possibly coming off IR. Burrow is good to go, and Mahomes is probable ([NFL.com](https://www.nfl.com/news/nfl-week-14-injury-report-2026-season), [Pickwatch](https://pickwatch.com/post/nfl-week-14-injury-report-tracker-2026)).\n\n**What the feedback loop says:**\n- Edge factor 1.2. Model disagreement is 22-14.\n- Lessons that decide picks today:\n  - Drop an outlier model rather than averaging it in (Cowboys, Dec 7).\n  - No backup-QB underdogs, unless both teams are on backups (Cardinals, Dec 6).\n  - Be wary of taking points with teams on extreme losing runs unless there's a concrete reason (Kings, Nov 29).\n\n## Best bets\n\n### Jets +3 (-114) vs. Broncos - 1 unit\n- **Win probability 58% (59.6% after the edge factor) vs. 53.3% implied. Only at +3.** At +2.5, Dimers' own cover number (53%) is too thin.\n- **Three models put Denver well below the market:**\n  - numberFire: 53.4% ([FanDuel Research](https://www.fanduel.com/research/broncos-vs-jets-predictions-odds-picks-best-bets-for-nfl-week-14-2026)).\n  - BetMGM: 52.7%.\n  - Dimers: 56.9%, and the Jets are its top NFL play this week ([Dimers](https://www.dimers.com/nfl/news/nfl-best-bets-12-13-2026-ac), [Dimers game page](https://www.dimers.com/nfl/predictions/2026_14_nyj_den)).\n  - The moneyline implies about 58-60% for Denver.\n  - ESPN's 70.5% is the outlier, so it's dropped (Cowboys lesson).\n- **The models' average (about 54%) fits Denver by about 1.** That makes +3, on the key number, worth about 2 points. In a 41.5-total game, 3 points matters even more.\n- **No QB issues:** Bo Nix is healthy, and Geno Smith stays the Jets' starter over Cade Klubnik. The Jets list four defensive pieces as questionable (Sherwood, Moore, Phillips, Freeland), so check inactives.\n\n### Chargers +3 (-110) at Raiders - 0.5 units\n- **Win probability 57% (58.4% after the edge factor) vs. 52.4% implied.**\n- **The models are inside the number:**\n  - Statz: Raiders 54%, 23-22 ([Statz](https://statz.ai/nfl/news/chargers-vs-raiders-prediction-picks-odds-december-13-2026)).\n  - Alphr: Chargers 52%.\n  - SportsLine backs the Chargers +3 to cover ([CBS/SportsLine](https://www.newsbreak.com/cbs-sports-1740733/5064752944119-week-14-nfl-odds-picks-predictions-computer-model-backs-panthers-and-chargers)).\n- **The line moved toward the Chargers:** it opened at Raiders -4 and is now -2.5 to -3 ([Covers](https://www.covers.com/nfl/chargers-vs-raiders-prediction-picks-dec-13-2026)).\n- **Why only half a unit:** the Chargers are 1-11, Herbert is having the worst season of his career, and the team just fired its OC. That's the Kings-lesson warning sign. The concrete reasons to bet anyway are three models plus a line moving our way. Bet only at +3. At +2.5, pass.\n\n## Leans & passes\n- **Dolphins +16.5 at Bears:** conditional. Two models are far under the number: Covers AI projects Bears 27-17, and SportsLine's AI 32-25 ([Covers AI](https://www.covers.com/nfl/ai-predictions-week-14-2026)). **If Malik Willis is active and starting, 1 unit on Miami at +15.5 or better.** If a backup starts, pass: the backup-QB-underdog rule applies (Dolphins, Nov 29).\n- **Panthers -5.5 vs. Saints (Rattler):** pass. numberFire's 76.6% is the outlier. Without it, Dimers (68%, 25-20), SportsHub (67%) and BetMGM (66.4%) sit at or below Kalshi's 71% ([FanDuel Research](https://www.fanduel.com/research/panthers-vs-saints-predictions-odds-picks-best-bets-for-nfl-week-14-2026), [Dimers](https://www.dimers.com/nfl/news/new-orleans-saints-vs-carolina-panthers-early-prediction-nfl-week-14-2026-ac)). SportsLine's top pick is Carolina, but Dimers' 5-point projection doesn't cover 5.5.\n- **Ravens -2.5 vs. Bucs:** pass. Dimers' 4.6% edge is contradicted by Covers AI, which projects Tampa Bay winning 24-23.\n- **Falcons at Browns (Dalton starts):** pass. Dimers' under 36.5 is a total, and totals are a losing market for us.\n- **Chiefs -2.5 at Bengals, Bills -2.5 at Packers, Rams/49ers, Colts/Eagles, Texans/Commanders, Giants/Seahawks, Titans/Lions:** pass. We found no models disagreeing with these prices by at least 3 points.\n\n## Risks\n- Inactives: Willis (Miami) and the Jets' defensive questionables.\n- Lines came from snippets and differ by book. The +3 numbers are the key to both picks.",
+ "sources": [
+  {
+   "url": "https://www.fanduel.com/research/broncos-vs-jets-predictions-odds-picks-best-bets-for-nfl-week-14-2026",
+   "title": "FanDuel Research - Broncos vs Jets (numberFire)"
+  },
+  {
+   "url": "https://www.dimers.com/nfl/news/nfl-best-bets-12-13-2026-ac",
+   "title": "Dimers - NFL best bets Dec 13"
+  },
+  {
+   "url": "https://www.dimers.com/nfl/predictions/2026_14_nyj_den",
+   "title": "Dimers - Broncos vs Jets"
+  },
+  {
+   "url": "https://statz.ai/nfl/news/chargers-vs-raiders-prediction-picks-odds-december-13-2026",
+   "title": "Statz - Chargers vs Raiders"
+  },
+  {
+   "url": "https://www.covers.com/nfl/chargers-vs-raiders-prediction-picks-dec-13-2026",
+   "title": "Covers - Chargers vs Raiders"
+  },
+  {
+   "url": "https://www.newsbreak.com/cbs-sports-1740733/5064752944119-week-14-nfl-odds-picks-predictions-computer-model-backs-panthers-and-chargers",
+   "title": "CBS/SportsLine - model backs Panthers and Chargers"
+  },
+  {
+   "url": "https://www.covers.com/nfl/ai-predictions-week-14-2026",
+   "title": "Covers - NFL AI picks Week 14"
+  },
+  {
+   "url": "https://www.fanduel.com/research/panthers-vs-saints-predictions-odds-picks-best-bets-for-nfl-week-14-2026",
+   "title": "FanDuel Research - Panthers vs Saints"
+  },
+  {
+   "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season",
+   "title": "NFL.com - Week 14 injury report"
+  },
+  {
+   "url": "https://pickwatch.com/post/nfl-week-14-injury-report-tracker-2026",
+   "title": "Pickwatch - Week 14 injury tracker"
+  },
+  {
+   "url": "https://www.cbssports.com/betting/news/week-14-nfl-betting-odds-lines-totals-spreads/",
+   "title": "CBS - Week 14 lines"
+  }
+ ],
+ "picks": [
+  {
+   "game_id": "DEN@NYJ",
+   "matchup": "Denver Broncos @ New York Jets",
+   "market": "spread",
+   "side": "home",
+   "selection": "Jets +3",
+   "line": 3,
+   "odds": -114,
+   "book": "DraftKings (+3 only)",
+   "win_probability": 0.596,
+   "units": 1,
+   "confidence": 3,
+   "summary": "numberFire 53.4%, BetMGM 52.7%, Dimers 56.9% for DEN vs ~59% market; +3 on the key number in a 41.5 total.",
+   "angles": [
+    "model_disagreement",
+    "key_number"
+   ]
+  },
+  {
+   "game_id": "LAC@LV",
+   "matchup": "Los Angeles Chargers @ Las Vegas Raiders",
+   "market": "spread",
+   "side": "away",
+   "selection": "Chargers +3",
+   "line": 3,
+   "odds": -110,
+   "book": "best available (+3 only)",
+   "win_probability": 0.584,
+   "units": 0.5,
+   "confidence": 2,
+   "summary": "Statz LV by 1, Alphr LAC 52%, SportsLine LAC cover; line moved from LV -4 to -2.5.",
+   "angles": [
+    "model_disagreement",
+    "sharp_move"
+   ]
+  }
+ ]
+}
