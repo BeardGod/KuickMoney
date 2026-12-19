@@ -1,0 +1,58 @@
+{
+ "league": "nfl",
+ "report_markdown": "## Slate overview\nSaturday NFL, Dec 19:\n- **Seahawks at Eagles**, 5:00 PM ET. SEA -11.5, total 38.5-39, ML -680.\n- **Bears at Bills**, 8:20 PM, CBS. BUF -2.5/-3, total 56.5 (opened 54.5), ML BUF -135 to -152.\n\nSources: [Action Network](https://www.actionnetwork.com/nfl-game/bears-bills-score-odds-december-19-2026/291039), [FanDuel Research](https://www.fanduel.com/research/bills-vs-bears-predictions-odds-picks-best-bets-for-nfl-week-15-2026).\n\n**What the feedback loop says:**\n- Last 60 days: 21-12, +4.37u (NFL 8-4, NCAAF 7-4). Edge factor 1.2. Model disagreement and injury edges are our best angles.\n- Lessons applied today: drop outlier models (Cowboys, Dec 7); no backup-QB underdogs (Dolphins, Nov 29); insist on the key number (Jets, Dec 13); add a moneyline piece when models put an underdog near a coin flip (Chargers, Dec 13).\n\n## Best bets\n\n### Bears +3 (-110) at Bills - 0.5 units\n- **Win probability 56% (about 57.2% after the edge factor) vs. 52.4% implied. Only at +3.** At +2.5, pass.\n- **With the outlier dropped, the models are under the market on Buffalo:**\n  - OPTIMAL: 54% ([OPTIMAL](https://www.optimal-bet.com/nfl/games/cf4ca527-2df5-45c4-af16-1f3fc8a6d751/bears-at-bills-2026-12-19)).\n  - The prediction-market model: Buffalo by 2.2, against the market's 3 ([PMP](https://predictionmarketspicks.com/nfl/bears-vs-bills-week-15-2026)).\n  - Dimers: its top NFL play is Bears +3.5 ([Dimers](https://www.dimers.com/nfl/news/nfl-best-bets-12-19-2026-ac)).\n  - The market implies about 58-60% for Buffalo.\n  - numberFire (65.2%) is the outlier on the other side and is dropped (Cowboys lesson).\n- **Buffalo's defense is short a starter** (fractured forearm). Caleb Williams has the better passer rating this season (97.7 to 92.1) despite a finger injury ([CBS](https://www.cbssports.com/nfl/news/bears-vs-bills-prediction-odds-pick-caleb-williams-josh-allen/)). Chicago lost LB Devin Bush for the season.\n- **Why only half a unit:** in a 56.5-total game the key number of 3 matters less, and numberFire disagrees. The moneyline (about +125) is a small optional add, following the Chargers lesson.\n\n## Leans & passes\n- **Eagles +11.5 vs. Seahawks:** pass by rule. Several projections are under the number (Leo model Seattle by 8.3, Dimers 24-15, Realgm 70%), but Philadelphia starts its third-string QB, Joe Milton III, who threw two late interceptions last week. That's a backup-QB underdog against a starting QB, the Dolphins rule ([Lineups](https://www.lineups.com/articles/seahawks-eagles-picks-predictions-odds-nfl-week-15/), [Dimers](https://www.dimers.com/nfl/news/seattle-seahawks-vs-philadelphia-eagles-early-prediction-nfl-week-15-2026-ac)).\n- **Bears-Bills total 56.5:** pass. It moved up from 54.5, and totals are a losing market for us.\n\n## Risks\n- Caleb Williams's finger and Buffalo's edge-rush availability (Gregory Rousseau).\n- Lines came from snippets and differ by book (Buffalo -2.5 vs. -3).",
+ "sources": [
+  {
+   "url": "https://www.fanduel.com/research/bills-vs-bears-predictions-odds-picks-best-bets-for-nfl-week-15-2026",
+   "title": "FanDuel Research - Bills vs Bears (numberFire)"
+  },
+  {
+   "url": "https://www.optimal-bet.com/nfl/games/cf4ca527-2df5-45c4-af16-1f3fc8a6d751/bears-at-bills-2026-12-19",
+   "title": "OPTIMAL - Bears at Bills"
+  },
+  {
+   "url": "https://predictionmarketspicks.com/nfl/bears-vs-bills-week-15-2026",
+   "title": "Prediction Markets Picks - Bears vs Bills"
+  },
+  {
+   "url": "https://www.dimers.com/nfl/news/nfl-best-bets-12-19-2026-ac",
+   "title": "Dimers - NFL best bets Dec 19"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/bears-vs-bills-prediction-odds-pick-caleb-williams-josh-allen/",
+   "title": "CBS - Bears vs Bills preview"
+  },
+  {
+   "url": "https://www.lineups.com/articles/seahawks-eagles-picks-predictions-odds-nfl-week-15/",
+   "title": "Lineups - Seahawks vs Eagles"
+  },
+  {
+   "url": "https://www.dimers.com/nfl/news/seattle-seahawks-vs-philadelphia-eagles-early-prediction-nfl-week-15-2026-ac",
+   "title": "Dimers - Seahawks vs Eagles"
+  },
+  {
+   "url": "https://www.actionnetwork.com/nfl-game/bears-bills-score-odds-december-19-2026/291039",
+   "title": "Action Network - Bears vs Bills odds"
+  }
+ ],
+ "picks": [
+  {
+   "game_id": "CHI@BUF",
+   "matchup": "Chicago Bears @ Buffalo Bills",
+   "market": "spread",
+   "side": "away",
+   "selection": "Bears +3",
+   "line": 3,
+   "odds": -110,
+   "book": "best available (+3 only)",
+   "win_probability": 0.572,
+   "units": 0.5,
+   "confidence": 2,
+   "summary": "OPTIMAL 54%, PMP model BUF by 2.2, Dimers Bears +3.5 vs ~59% market; numberFire outlier dropped.",
+   "angles": [
+    "model_disagreement",
+    "key_number"
+   ]
+  }
+ ]
+}

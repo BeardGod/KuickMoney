@@ -4,7 +4,7 @@
 
 | | Record | Units | ROI | Bets |
 |---|---|---|---|---|
-| All | 35-27-1 | -0.27 | -0.7% | 63 |
+| All | 37-27-1 | +1.06 | 2.6% | 65 |
 
 ## By league
 
@@ -16,7 +16,7 @@
 | mlb | 1-1-0 | -0.3 | -14.8% | 2 |
 | nba | 5-3-0 | +0.59 | 14.9% | 8 |
 | ncaaf | 13-10-0 | -0.29 | -1.9% | 23 |
-| nfl | 11-9-1 | -0.58 | -4.5% | 21 |
+| nfl | 13-9-1 | +0.75 | 5.2% | 23 |
 | ucl | 2-0-0 | +0.87 | 87.0% | 2 |
 | unl | 1-1-0 | -0.2 | -10.0% | 2 |
 
@@ -25,7 +25,7 @@
 | | Record | Units | ROI | Bets |
 |---|---|---|---|---|
 | moneyline | 10-4-0 | +2.24 | 24.9% | 14 |
-| spread | 23-19-1 | +0.31 | 1.2% | 43 |
+| spread | 25-19-1 | +1.64 | 5.9% | 45 |
 | total | 2-4-0 | -2.82 | -66.3% | 6 |
 
 Pending picks: 2
@@ -36,13 +36,13 @@ Beat the closing line on **20.0%** of 10 picks; average +0.2 points and +0.1% im
 
 ## Calibration
 
-Predicted 55.3% vs. actual 56.5% over 62 bets (Brier 0.244). Edge factor: **1.2** (the analyst scales its estimated edge by this).
+Predicted 55.5% vs. actual 57.8% over 64 bets (Brier 0.241). Edge factor: **1.2** (the analyst scales its estimated edge by this).
 
 | Predicted range | Bets | Avg predicted | Actual win rate |
 |---|---|---|---|
 | 0%-50% | 2 | 46.0% | 0.0% |
 | 50%-55% | 22 | 53.7% | 59.1% |
-| 55%-60% | 32 | 56.1% | 56.2% |
+| 55%-60% | 34 | 56.3% | 58.8% |
 | 60%-65% | 6 | 60.5% | 66.7% |
 
 ## By angle
@@ -53,14 +53,14 @@ Predicted 55.3% vs. actual 56.5% over 62 bets (Brier 0.244). Edge factor: **1.2*
 | form_gap | 3-2 | +0.17 | 5 |
 | home_dog | 1-3 | -1.04 | 4 |
 | injury_edge | 14-6 | +4.25 | 21 |
-| key_number | 3-3 | +0.07 | 6 |
+| key_number | 4-3 | +0.94 | 7 |
 | low_scoring_script | 0-2 | -2.0 | 2 |
 | model_consensus | 6-4 | +0.58 | 10 |
-| model_disagreement | 22-14 | +3.22 | 37 |
+| model_disagreement | 24-14 | +4.55 | 39 |
 | pitching_mismatch | 1-1 | -0.3 | 2 |
 | public_fade | 2-5 | -2.88 | 7 |
 | qb_change | 2-3 | -1.62 | 5 |
-| sharp_move | 6-5 | -0.05 | 11 |
+| sharp_move | 7-5 | +0.41 | 12 |
 | situational | 2-2 | -0.12 | 4 |
 
 Lessons log: `data/lessons.md`
@@ -69,6 +69,8 @@ Lessons log: `data/lessons.md`
 
 | Date | League | Bet | Odds | Units | Result | Final | Units +/- |
 |---|---|---|---|---|---|---|---|
+| 2026-12-13 | NFL | Chargers +3 | -110 | 0.5 | WIN | LAC 41 - LV 18 | +0.455 |
+| 2026-12-13 | NFL | Jets +3 | -114 | 1 | WIN | DEN 24 - NYJ 22 | +0.877 |
 | 2026-12-07 | NFL | Cowboys +6.5 | -110 | 1 | LOSS | DAL 10 - SEA 36 | -1.0 |
 | 2026-12-06 | NFL | Cardinals +4.5 | -110 | 0.5 | WIN | PHI 38 - ARI 39 | +0.455 |
 | 2026-12-05 | NCAAF | Georgia -7.5 | -110 | 1 | WIN | TEX 17 - UGA 34 | +0.909 |
@@ -117,5 +119,3 @@ Lessons log: `data/lessons.md`
 | 2026-10-13 | UCL | Atletico Madrid ML | -105 | 0.5 | WIN | MUN 0 - ATM 2 | +0.476 |
 | 2026-10-11 | NFL | Dolphins +7.5 | -108 | 0.5 | WIN | CIN 31 - MIA 24 | +0.463 |
 | 2026-10-11 | NFL | Raiders +3.5 | -105 | 1.0 | LOSS | LV 17 - NE 45 | -1.0 |
-| 2026-10-09 | NCAAF | Florida State +4 | -108 | 0.5 | LOSS | FSU 20 - LOU 44 | -0.5 |
-| 2026-10-09 | NCAAF | Iowa State +10.5 | -115 | 1 | LOSS | ISU 10 - BYU 24 | -1.0 |

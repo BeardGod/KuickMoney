@@ -1,0 +1,58 @@
+{
+ "league": "ncaaf",
+ "report_markdown": "## Slate overview\nCollege Football Playoff first round, Saturday Dec 19 (all on campus):\n- **No. 11 Iowa at No. 6 Tennessee**, noon ET, ABC/ESPN. TEN -3.5/-4.5 (opened -6), total 36.5-37.5.\n- **No. 12 Boise State at No. 5 Texas**, 3:30 PM, TNT. TEX -20.5, total 51.5, ML -1400 / +810.\n- **No. 10 Texas Tech at No. 7 Miami**, 7:30 PM, TNT. MIA -6.5, total 64.5, ML -225 / +188.\n\nSources: [CBS](https://www.cbssports.com/college-football/news/college-football-bowl-games-odds-2026-27/), [FanDuel Research](https://www.fanduel.com/research/college-football-bowl-season-schedule-odds-every-game).\n\n**What the feedback loop says:**\n- Last 60 days: 21-12, +4.37u (NFL 8-4, NCAAF 7-4). Edge factor 1.2. Model disagreement and injury edges are our best angles.\n- Lessons applied today: drop outlier models (Cowboys, Dec 7); no backup-QB underdogs (Dolphins, Nov 29); insist on the key number (Jets, Dec 13); add a moneyline piece when models put an underdog near a coin flip (Chargers, Dec 13).\n\n## Best bets\n\n### Boise State +20.5 (-110) at Texas - 1 unit\n- **Win probability 59% (about 60.8% after the edge factor) vs. 52.4% implied.**\n- **Every projection we found is under the number:**\n  - ESPN FPI: Texas by 15.8, 86% to win ([ESPN](https://www.espn.com/college-football/story/_/id/50801118/connelly-cfp-first-round-preview)).\n  - SP+: Texas 32.5-21.7, by 10.8.\n  - DraftKings' own projection: 35-16.5, by 18.5.\n  - Bleacher Report: 41-24, by 17 ([Bleacher Report](https://bleacherreport.com/articles/25545261-2026-college-football-playoff-first-round-picks-every-game)).\n- **Texas has offensive problems:** OT Trevor Goosby, RB Hollywood Smothers, TE Nick Townsend and three others are out. Arch Manning starts through a minor clavicle injury (he wore a sling this week) ([On3](https://www.on3.com/teams/texas-longhorns/news/latest-from-texas-on-fridays-cfb-playoffs-injury-report-vs-boise-state/), [SI](https://www.si.com/college/texas/football/cfb-hall-of-famer-warns-texas-o-line-struggles-could-doom-longhorns)).\n- **Boise State's QB is healthy:** Maddux Madsen has career-best efficiency (66.4% completions, 8.82 yards per attempt, 1.4% interception rate). Boise State is without Alanis, Rasmussen and Edward ([SI](https://www.si.com/college/boise-state/football/boise-state-down-key-defensive-player-for-college-football-playoff-matchup-with-texas)).\n- Bet it only at +20 or better.\n\n## Leans & passes\n- **Iowa +4.5 at Tennessee:** lean only. The line fell from 6 to 3.5-4.5. Sharp Football, CBS and SI back Iowa (SI projects Iowa 20-17), but Covers' model has Tennessee 20-13 ([Covers](https://www.covers.com/ncaaf/iowa-vs-tennessee-prediction-picks-odds-dec-19-2026)), and we found no FPI or SP+ numbers. If you play it, take +4.5 only; in a 37 total, every point matters.\n- **Miami -6.5 vs. Texas Tech:** pass. A Texas court made QB Thomas Castellanos eligible, and an appeals court denied the NCAA's emergency stay, so the CFP says he can play ([ESPN](https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing)). With him in, FPI (Miami by 8.5) and SP+ (by 6.1) average out to the line. If the order is overturned before kickoff and Texas Tech starts a backup, Miami at -6.5 becomes a 0.5-unit play (fading the side with the unsettled QB has worked).\n- **Totals:** pass.\n\n## Risks\n- Final CFP availability reports come out 90 minutes before each kickoff.\n- Castellanos's legal status can still change.",
+ "sources": [
+  {
+   "url": "https://www.espn.com/college-football/story/_/id/50801118/connelly-cfp-first-round-preview",
+   "title": "ESPN - Connelly CFP first-round preview (SP+/FPI)"
+  },
+  {
+   "url": "https://www.espn.com/espn/betting/story/_/id/50731846/2026-cfp-first-round-betting-lines-odds",
+   "title": "ESPN - CFP first-round lines"
+  },
+  {
+   "url": "https://bleacherreport.com/articles/25545261-2026-college-football-playoff-first-round-picks-every-game",
+   "title": "Bleacher Report - CFP first-round picks"
+  },
+  {
+   "url": "https://www.on3.com/teams/texas-longhorns/news/latest-from-texas-on-fridays-cfb-playoffs-injury-report-vs-boise-state/",
+   "title": "On3 - Texas injury report"
+  },
+  {
+   "url": "https://www.si.com/college/boise-state/football/boise-state-down-key-defensive-player-for-college-football-playoff-matchup-with-texas",
+   "title": "SI - Boise State injury news"
+  },
+  {
+   "url": "https://www.covers.com/ncaaf/iowa-vs-tennessee-prediction-picks-odds-dec-19-2026",
+   "title": "Covers - Iowa vs Tennessee"
+  },
+  {
+   "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
+   "title": "ESPN - Castellanos can play"
+  },
+  {
+   "url": "https://www.cbssports.com/college-football/news/college-football-bowl-games-odds-2026-27/",
+   "title": "CBS - bowl/CFP odds"
+  }
+ ],
+ "picks": [
+  {
+   "game_id": "BOISE@TEX",
+   "matchup": "Boise State Broncos @ Texas Longhorns (CFP first round)",
+   "market": "spread",
+   "side": "away",
+   "selection": "Boise State +20.5",
+   "line": 20.5,
+   "odds": -110,
+   "book": "best available (+20 or better)",
+   "win_probability": 0.608,
+   "units": 1,
+   "confidence": 3,
+   "summary": "FPI by 15.8, SP+ by 10.8, DK 18.5, BR 17 - all under 20.5; Texas OL depleted, Manning clavicle.",
+   "angles": [
+    "model_disagreement",
+    "injury_edge"
+   ]
+  }
+ ]
+}
