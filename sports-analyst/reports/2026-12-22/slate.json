@@ -1,0 +1,3114 @@
+{
+  "ncaaf": [
+    {
+      "id": "401874411",
+      "league": "ncaaf",
+      "start": "2026-12-23T01:30Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 8:30 PM EST",
+      "home": {
+        "name": "Washington Huskies",
+        "abbr": "WASH",
+        "record": "8-4",
+        "rank": 22,
+        "score": 0
+      },
+      "away": {
+        "name": "Arizona State Sun Devils",
+        "abbr": "ASU",
+        "record": "6-6",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Independence Stadium",
+      "neutral": true,
+      "weather": "Mostly cloudy 61F",
+      "broadcast": "ESPN",
+      "line": {
+        "provider": "DraftKings",
+        "details": "WASH -9.5",
+        "spread": -9.5,
+        "total": 48.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401874409",
+      "league": "ncaaf",
+      "start": "2026-12-22T18:30Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 1:30 PM EST",
+      "home": {
+        "name": "Miami (OH) RedHawks",
+        "abbr": "M-OH",
+        "record": "8-4",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Delaware Blue Hens",
+        "abbr": "DEL",
+        "record": "6-6",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Juan Ram\u00f3n Loubriel Stadium",
+      "neutral": true,
+      "weather": null,
+      "broadcast": "ESPN",
+      "line": {
+        "provider": "DraftKings",
+        "details": "DEL -2.5",
+        "spread": 2.5,
+        "total": 56.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401874410",
+      "league": "ncaaf",
+      "start": "2026-12-22T22:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 5:00 PM EST",
+      "home": {
+        "name": "Georgia Southern Eagles",
+        "abbr": "GASO",
+        "record": "9-4",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Toledo Rockets",
+        "abbr": "TOL",
+        "record": "11-2",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Acrisure Bounce House",
+      "neutral": true,
+      "weather": "Cloudy 71F",
+      "broadcast": "ESPN",
+      "line": {
+        "provider": "DraftKings",
+        "details": "GASO -10.5",
+        "spread": -10.5,
+        "total": 51.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    }
+  ],
+  "nba": [
+    {
+      "id": "401910169",
+      "league": "nba",
+      "start": "2026-12-23T00:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 7:00 PM EST",
+      "home": {
+        "name": "Washington Wizards",
+        "abbr": "WSH",
+        "record": "10-19",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Toronto Raptors",
+        "abbr": "TOR",
+        "record": "12-16",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Capital One Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "NBA League Pass, MNMT",
+      "line": {
+        "provider": "DraftKings",
+        "details": "WSH -1.5",
+        "spread": -1.5,
+        "total": 221.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401910170",
+      "league": "nba",
+      "start": "2026-12-23T01:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 8:00 PM EST",
+      "home": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "record": "15-13",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "record": "16-12",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Paycom Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "NBC, KSBI, Thunder App",
+      "line": {
+        "provider": "DraftKings",
+        "details": "OKC -1.5",
+        "spread": -1.5,
+        "total": 218.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401910171",
+      "league": "nba",
+      "start": "2026-12-23T03:30Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 10:30 PM EST",
+      "home": {
+        "name": "Golden State Warriors",
+        "abbr": "GS",
+        "record": "15-13",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "record": "16-11",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Chase Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "NBC, KFAA-TV, MavsTV",
+      "line": {
+        "provider": "DraftKings",
+        "details": "GS -3.5",
+        "spread": -3.5,
+        "total": 227.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    }
+  ],
+  "ncaamb": [
+    {
+      "id": "401921807",
+      "league": "ncaamb",
+      "start": "2026-12-22T18:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 1:00 PM EST",
+      "home": {
+        "name": "Kentucky Wildcats",
+        "abbr": "UK",
+        "record": "9-3",
+        "rank": 25,
+        "score": 0
+      },
+      "away": {
+        "name": "Sacred Heart Pioneers",
+        "abbr": "SHU",
+        "record": "4-9",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Rupp Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "SEC Network",
+      "line": {
+        "provider": "DraftKings",
+        "details": "UK -29.5",
+        "spread": -29.5,
+        "total": 159.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401926139",
+      "league": "ncaamb",
+      "start": "2026-12-22T21:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 4:00 PM EST",
+      "home": {
+        "name": "UCLA Bruins",
+        "abbr": "UCLA",
+        "record": "11-1",
+        "rank": 10,
+        "score": 0
+      },
+      "away": {
+        "name": "UC Riverside Highlanders",
+        "abbr": "UCR",
+        "record": "4-7",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Pauley Pavilion",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "B1G+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "UCLA -29.5",
+        "spread": -29.5,
+        "total": 154.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401929376",
+      "league": "ncaamb",
+      "start": "2026-12-22T21:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 4:00 PM EST",
+      "home": {
+        "name": "Ole Miss Rebels",
+        "abbr": "MISS",
+        "record": "11-1",
+        "rank": 19,
+        "score": 0
+      },
+      "away": {
+        "name": "Southern Miss Golden Eagles",
+        "abbr": "USM",
+        "record": "6-8",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Mississippi Coast Coliseum",
+      "neutral": true,
+      "weather": null,
+      "broadcast": "SECN+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "MISS -27.5",
+        "spread": -27.5,
+        "total": 148.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401921813",
+      "league": "ncaamb",
+      "start": "2026-12-22T23:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 6:00 PM EST",
+      "home": {
+        "name": "LSU Tigers",
+        "abbr": "LSU",
+        "record": "11-0",
+        "rank": 4,
+        "score": 0
+      },
+      "away": {
+        "name": "Louisiana Ragin' Cajuns",
+        "abbr": "UL",
+        "record": "4-8",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Pete Maravich Assembly Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "SEC Network",
+      "line": {
+        "provider": "DraftKings",
+        "details": "LSU -27.5",
+        "spread": -27.5,
+        "total": 139.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401925759",
+      "league": "ncaamb",
+      "start": "2026-12-22T23:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 6:00 PM EST",
+      "home": {
+        "name": "Michigan State Spartans",
+        "abbr": "MSU",
+        "record": "11-1",
+        "rank": 5,
+        "score": 0
+      },
+      "away": {
+        "name": "Oakland Golden Grizzlies",
+        "abbr": "OAK",
+        "record": "1-12",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Breslin Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "BTN",
+      "line": {
+        "provider": "DraftKings",
+        "details": "MSU -26.5",
+        "spread": -26.5,
+        "total": 145.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401909794",
+      "league": "ncaamb",
+      "start": "2026-12-22T23:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 6:00 PM EST",
+      "home": {
+        "name": "Kansas Jayhawks",
+        "abbr": "KU",
+        "record": "10-2",
+        "rank": 12,
+        "score": 0
+      },
+      "away": {
+        "name": "Indiana State Sycamores",
+        "abbr": "INST",
+        "record": "5-8",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Allen Fieldhouse",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN2",
+      "line": {
+        "provider": "DraftKings",
+        "details": "KU -31.5",
+        "spread": -31.5,
+        "total": 153.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401916295",
+      "league": "ncaamb",
+      "start": "2026-12-23T00:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 7:00 PM EST",
+      "home": {
+        "name": "Indiana Hoosiers",
+        "abbr": "IU",
+        "record": "13-0",
+        "rank": 13,
+        "score": 0
+      },
+      "away": {
+        "name": "Fairleigh Dickinson Knights",
+        "abbr": "FDU",
+        "record": "8-5",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Simon Skjodt Assembly Hall",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "B1G+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "IU -35.5",
+        "spread": -35.5,
+        "total": 150.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401926775",
+      "league": "ncaamb",
+      "start": "2026-12-23T03:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 10:00 PM EST",
+      "home": {
+        "name": "USC Trojans",
+        "abbr": "USC",
+        "record": "12-1",
+        "rank": 15,
+        "score": 0
+      },
+      "away": {
+        "name": "Western Michigan Broncos",
+        "abbr": "WMU",
+        "record": "9-3",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Galen Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "BTN",
+      "line": {
+        "provider": "DraftKings",
+        "details": "USC -21.5",
+        "spread": -21.5,
+        "total": 148.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401919013",
+      "league": "ncaamb",
+      "start": "2026-12-22T17:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 12:00 PM EST",
+      "home": {
+        "name": "Tulane Green Wave",
+        "abbr": "TULN",
+        "record": "7-6",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Western Kentucky Hilltoppers",
+        "abbr": "WKU",
+        "record": "8-4",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Amerant Bank Arena",
+      "neutral": true,
+      "weather": null,
+      "broadcast": "Spiideo",
+      "line": {
+        "provider": "DraftKings",
+        "details": "WKU -9.5",
+        "spread": 9.5,
+        "total": 152.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401918460",
+      "league": "ncaamb",
+      "start": "2026-12-22T17:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 12:00 PM EST",
+      "home": {
+        "name": "William & Mary Tribe",
+        "abbr": "W&M",
+        "record": "8-5",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Coastal Carolina Chanticleers",
+        "abbr": "CCU",
+        "record": "8-6",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Kaplan Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "FloSports",
+      "line": {
+        "provider": "DraftKings",
+        "details": "W&M -7.5",
+        "spread": -7.5,
+        "total": 159.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401911387",
+      "league": "ncaamb",
+      "start": "2026-12-22T17:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 12:00 PM EST",
+      "home": {
+        "name": "IU Indianapolis Jaguars",
+        "abbr": "IUIN",
+        "record": "7-6",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Charleston Southern Buccaneers",
+        "abbr": "CHSO",
+        "record": "7-7",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "The Jungle",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "IUIN -4.5",
+        "spread": -4.5,
+        "total": 161.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401923314",
+      "league": "ncaamb",
+      "start": "2026-12-22T18:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 1:00 PM EST",
+      "home": {
+        "name": "New Hampshire Wildcats",
+        "abbr": "UNH",
+        "record": "6-8",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Fairfield Stags",
+        "abbr": "FAIR",
+        "record": "8-4",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Lundholm Gymnasium",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "FAIR -4.5",
+        "spread": 4.5,
+        "total": 135.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401921759",
+      "league": "ncaamb",
+      "start": "2026-12-22T18:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 1:00 PM EST",
+      "home": {
+        "name": "UCF Knights",
+        "abbr": "UCF",
+        "record": "7-6",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Towson Tigers",
+        "abbr": "TOW",
+        "record": "7-5",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Addition Financial Arena",
+      "neutral": false,
+      "weather": "2 63F",
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "UCF -10.5",
+        "spread": -10.5,
+        "total": 143.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401918965",
+      "league": "ncaamb",
+      "start": "2026-12-22T18:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 1:00 PM EST",
+      "home": {
+        "name": "NC State Wolfpack",
+        "abbr": "NCSU",
+        "record": "9-4",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Alabama A&M Bulldogs",
+        "abbr": "AAMU",
+        "record": "6-6",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Lenovo Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ACCNX",
+      "line": {
+        "provider": "DraftKings",
+        "details": "NCSU -29.5",
+        "spread": -29.5,
+        "total": 147.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401925778",
+      "league": "ncaamb",
+      "start": "2026-12-22T19:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 2:00 PM EST",
+      "home": {
+        "name": "Davidson Wildcats",
+        "abbr": "DAV",
+        "record": "11-2",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "UT Martin Skyhawks",
+        "abbr": "UTM",
+        "record": "9-6",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "John M. Belk Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "DAV -9.5",
+        "spread": -9.5,
+        "total": 135.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401921103",
+      "league": "ncaamb",
+      "start": "2026-12-22T19:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 2:00 PM EST",
+      "home": {
+        "name": "Rice Owls",
+        "abbr": "RICE",
+        "record": "9-4",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Texas Southern Tigers",
+        "abbr": "TXSO",
+        "record": "1-11",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Tudor Fieldhouse",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "RICE -15.5",
+        "spread": -15.5,
+        "total": 154.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401918082",
+      "league": "ncaamb",
+      "start": "2026-12-22T19:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 2:00 PM EST",
+      "home": {
+        "name": "Clemson Tigers",
+        "abbr": "CLEM",
+        "record": "6-7",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Colgate Raiders",
+        "abbr": "COLG",
+        "record": "7-6",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Littlejohn Coliseum",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ACCNX",
+      "line": {
+        "provider": "DraftKings",
+        "details": "CLEM -14.5",
+        "spread": -14.5,
+        "total": 137.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401925635",
+      "league": "ncaamb",
+      "start": "2026-12-22T20:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 3:00 PM EST",
+      "home": {
+        "name": "James Madison Dukes",
+        "abbr": "JMU",
+        "record": "9-4",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Coppin State Eagles",
+        "abbr": "COPP",
+        "record": "3-12",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Atlantic Union Bank Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "JMU -18.5",
+        "spread": -18.5,
+        "total": 138.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401921040",
+      "league": "ncaamb",
+      "start": "2026-12-22T20:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 3:00 PM EST",
+      "home": {
+        "name": "Louisiana Tech Bulldogs",
+        "abbr": "LT",
+        "record": "9-5",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Jackson State Tigers",
+        "abbr": "JKST",
+        "record": "2-10",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Thomas Assembly Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "LT -13.5",
+        "spread": -13.5,
+        "total": 135.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401909769",
+      "league": "ncaamb",
+      "start": "2026-12-22T20:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 3:00 PM EST",
+      "home": {
+        "name": "Colorado Buffaloes",
+        "abbr": "COLO",
+        "record": "6-6",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "North Dakota Fighting Hawks",
+        "abbr": "UND",
+        "record": "8-7",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "CU Events Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "COLO -19.5",
+        "spread": -19.5,
+        "total": 150.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401925844",
+      "league": "ncaamb",
+      "start": "2026-12-22T21:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 4:00 PM EST",
+      "home": {
+        "name": "Liberty Flames",
+        "abbr": "LIB",
+        "record": "9-4",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Maryland Eastern Shore Hawks",
+        "abbr": "UMES",
+        "record": "2-14",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Liberty Arena (VA)",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "LIB -26.5",
+        "spread": -26.5,
+        "total": 130.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401921823",
+      "league": "ncaamb",
+      "start": "2026-12-22T21:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 4:00 PM EST",
+      "home": {
+        "name": "South Carolina Gamecocks",
+        "abbr": "SC",
+        "record": "10-2",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "North Carolina Central Eagles",
+        "abbr": "NCCU",
+        "record": "3-11",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Colonial Life Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "SECN+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "SC -27.5",
+        "spread": -27.5,
+        "total": 136.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401917584",
+      "league": "ncaamb",
+      "start": "2026-12-22T21:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 4:00 PM EST",
+      "home": {
+        "name": "San Diego Toreros",
+        "abbr": "USD",
+        "record": "9-4",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Cal State Bakersfield Roadrunners",
+        "abbr": "CSUB",
+        "record": "7-4",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Jenny Craig Pavilion",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "USD -8.5",
+        "spread": -8.5,
+        "total": 143.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401916323",
+      "league": "ncaamb",
+      "start": "2026-12-22T21:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 4:00 PM EST",
+      "home": {
+        "name": "Ohio State Buckeyes",
+        "abbr": "OSU",
+        "record": "7-6",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Mississippi Valley State Delta Devils",
+        "abbr": "MVSU",
+        "record": "0-11",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Schottenstein Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "BTN",
+      "line": {
+        "provider": "DraftKings",
+        "details": "OSU -34.5",
+        "spread": -34.5,
+        "total": 151.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401911317",
+      "league": "ncaamb",
+      "start": "2026-12-22T21:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 4:00 PM EST",
+      "home": {
+        "name": "Brown Bears",
+        "abbr": "BRWN",
+        "record": "5-8",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Stony Brook Seawolves",
+        "abbr": "STBK",
+        "record": "10-3",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Pizzitola Sports Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "STBK -5.5",
+        "spread": 5.5,
+        "total": 137.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401909736",
+      "league": "ncaamb",
+      "start": "2026-12-22T21:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 4:00 PM EST",
+      "home": {
+        "name": "Wake Forest Demon Deacons",
+        "abbr": "WAKE",
+        "record": "9-4",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Presbyterian Blue Hose",
+        "abbr": "PRES",
+        "record": "6-7",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "LJVM Coliseum",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ACCNX",
+      "line": {
+        "provider": "DraftKings",
+        "details": "WAKE -18.5",
+        "spread": -18.5,
+        "total": 148.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401909724",
+      "league": "ncaamb",
+      "start": "2026-12-22T21:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 4:00 PM EST",
+      "home": {
+        "name": "Syracuse Orange",
+        "abbr": "SYR",
+        "record": "10-2",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Binghamton Bearcats",
+        "abbr": "BING",
+        "record": "8-5",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "JMA Wireless Dome",
+      "neutral": false,
+      "weather": "6 33F",
+      "broadcast": "ACC Network",
+      "line": {
+        "provider": "DraftKings",
+        "details": "SYR -29.5",
+        "spread": -29.5,
+        "total": 141.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401917587",
+      "league": "ncaamb",
+      "start": "2026-12-22T22:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 5:00 PM EST",
+      "home": {
+        "name": "Long Beach State Beach",
+        "abbr": "LBSU",
+        "record": "4-7",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Portland Pilots",
+        "abbr": "PORT",
+        "record": "6-8",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "LBS Financial Credit Union Pyramid",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "LBSU -1.5",
+        "spread": -1.5,
+        "total": 144.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401925903",
+      "league": "ncaamb",
+      "start": "2026-12-22T23:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 6:00 PM EST",
+      "home": {
+        "name": "Drexel Dragons",
+        "abbr": "DREX",
+        "record": "6-6",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Norfolk State Spartans",
+        "abbr": "NORF",
+        "record": "5-11",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Daskalakis Athletic Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "FloSports",
+      "line": {
+        "provider": "DraftKings",
+        "details": "DREX -8.5",
+        "spread": -8.5,
+        "total": 137.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401921164",
+      "league": "ncaamb",
+      "start": "2026-12-22T23:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 6:00 PM EST",
+      "home": {
+        "name": "Charlotte 49ers",
+        "abbr": "CLT",
+        "record": "11-2",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "North Carolina A&T Aggies",
+        "abbr": "NCAT",
+        "record": "7-5",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Halton Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "CLT -14.5",
+        "spread": -14.5,
+        "total": 143.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401919814",
+      "league": "ncaamb",
+      "start": "2026-12-22T23:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 6:00 PM EST",
+      "home": {
+        "name": "San Diego State Aztecs",
+        "abbr": "SDSU",
+        "record": "9-2",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Long Island University Sharks",
+        "abbr": "LIU",
+        "record": "2-11",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Viejas Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "YouTube",
+      "line": {
+        "provider": "DraftKings",
+        "details": "SDSU -28.5",
+        "spread": -28.5,
+        "total": 145.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401918063",
+      "league": "ncaamb",
+      "start": "2026-12-22T23:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 6:00 PM EST",
+      "home": {
+        "name": "California Golden Bears",
+        "abbr": "CAL",
+        "record": "10-3",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Northeastern Huskies",
+        "abbr": "NE",
+        "record": "5-8",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Haas Pavilion",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ACCNX",
+      "line": {
+        "provider": "DraftKings",
+        "details": "CAL -16.5",
+        "spread": -16.5,
+        "total": 153.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401917588",
+      "league": "ncaamb",
+      "start": "2026-12-22T23:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 6:00 PM EST",
+      "home": {
+        "name": "Loyola Marymount Lions",
+        "abbr": "LMU",
+        "record": "6-8",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Wyoming Cowboys",
+        "abbr": "WYO",
+        "record": "10-3",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Gersten Pavilion",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "WYO -7.5",
+        "spread": 7.5,
+        "total": 142.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401912219",
+      "league": "ncaamb",
+      "start": "2026-12-22T23:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 6:00 PM EST",
+      "home": {
+        "name": "Pennsylvania Quakers",
+        "abbr": "PENN",
+        "record": "9-4",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "American University Eagles",
+        "abbr": "AMER",
+        "record": "7-6",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "The Palestra",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "PENN -5.5",
+        "spread": -5.5,
+        "total": 148.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401911833",
+      "league": "ncaamb",
+      "start": "2026-12-22T23:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 6:00 PM EST",
+      "home": {
+        "name": "Wofford Terriers",
+        "abbr": "WOF",
+        "record": "7-7",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Western Carolina Catamounts",
+        "abbr": "WCU",
+        "record": "6-7",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Jerry Richardson Indoor Stadium",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "WOF -1.5",
+        "spread": -1.5,
+        "total": 149.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401911062",
+      "league": "ncaamb",
+      "start": "2026-12-22T23:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 6:00 PM EST",
+      "home": {
+        "name": "Rhode Island Rams",
+        "abbr": "URI",
+        "record": "10-2",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Buffalo Bulls",
+        "abbr": "BUF",
+        "record": "5-7",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Thomas M. Ryan Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "URI -6.5",
+        "spread": -6.5,
+        "total": 144.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401909704",
+      "league": "ncaamb",
+      "start": "2026-12-22T23:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 6:00 PM EST",
+      "home": {
+        "name": "Florida State Seminoles",
+        "abbr": "FSU",
+        "record": "9-4",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Bethune-Cookman Wildcats",
+        "abbr": "BCU",
+        "record": "2-10",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Donald L. Tucker Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ACC Network",
+      "line": {
+        "provider": "DraftKings",
+        "details": "FSU -21.5",
+        "spread": -21.5,
+        "total": 157.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401920575",
+      "league": "ncaamb",
+      "start": "2026-12-22T23:30Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 6:30 PM EST",
+      "home": {
+        "name": "Villanova Wildcats",
+        "abbr": "VILL",
+        "record": "8-4",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Providence Friars",
+        "abbr": "PROV",
+        "record": "8-5",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Finneran Pavilion",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "FS1",
+      "line": {
+        "provider": "DraftKings",
+        "details": "VILL -1.5",
+        "spread": -1.5,
+        "total": 143.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401928355",
+      "league": "ncaamb",
+      "start": "2026-12-23T00:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 7:00 PM EST",
+      "home": {
+        "name": "Fresno State Bulldogs",
+        "abbr": "FRES",
+        "record": "8-5",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "UC Santa Barbara Gauchos",
+        "abbr": "UCSB",
+        "record": "10-1",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Save Mart Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "YouTube",
+      "line": {
+        "provider": "DraftKings",
+        "details": "UCSB -5.5",
+        "spread": 5.5,
+        "total": 144.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401924740",
+      "league": "ncaamb",
+      "start": "2026-12-23T00:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 7:00 PM EST",
+      "home": {
+        "name": "Princeton Tigers",
+        "abbr": "PRIN",
+        "record": "8-5",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Temple Owls",
+        "abbr": "TEM",
+        "record": "7-6",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Jadwin Gymnasium",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+, NBC Sports Phil, SNY",
+      "line": {
+        "provider": "DraftKings",
+        "details": "TEM -1.5",
+        "spread": 1.5,
+        "total": 146.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    }
+  ],
+  "ncaawb": [
+    {
+      "id": "401927067",
+      "league": "ncaawb",
+      "start": "2026-12-22T17:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 12:00 PM EST",
+      "home": {
+        "name": "Illinois Fighting Illini",
+        "abbr": "ILL",
+        "record": "12-0",
+        "rank": 19,
+        "score": 0
+      },
+      "away": {
+        "name": "Old Dominion Monarchs",
+        "abbr": "ODU",
+        "record": "6-6",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "State Farm Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "B1G+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "ILL -33.5",
+        "spread": -33.5,
+        "total": 143.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401921458",
+      "league": "ncaawb",
+      "start": "2026-12-22T17:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 12:00 PM EST",
+      "home": {
+        "name": "Purdue Boilermakers",
+        "abbr": "PUR",
+        "record": "8-4",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Western Michigan Broncos",
+        "abbr": "WMU",
+        "record": "5-5",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Mackey Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "B1G+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "PUR -15.5",
+        "spread": -15.5,
+        "total": 128.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401918043",
+      "league": "ncaawb",
+      "start": "2026-12-22T17:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 12:00 PM EST",
+      "home": {
+        "name": "Miami Hurricanes",
+        "abbr": "MIA",
+        "record": "11-3",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Boston College Eagles",
+        "abbr": "BC",
+        "record": "8-5",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Watsco Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ACCNX",
+      "line": {
+        "provider": "DraftKings",
+        "details": "MIA -21.5",
+        "spread": -21.5,
+        "total": 132.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401923489",
+      "league": "ncaawb",
+      "start": "2026-12-22T18:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 1:00 PM EST",
+      "home": {
+        "name": "Texas A&M Aggies",
+        "abbr": "TA&M",
+        "record": "9-4",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Prairie View A&M Lady Panthers",
+        "abbr": "PV",
+        "record": "4-6",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Reed Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "SECN+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "TA&M -32.5",
+        "spread": -32.5,
+        "total": 125.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401916013",
+      "league": "ncaawb",
+      "start": "2026-12-22T18:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 1:00 PM EST",
+      "home": {
+        "name": "Virginia Cavaliers",
+        "abbr": "UVA",
+        "record": "9-5",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Stony Brook Seawolves",
+        "abbr": "STBK",
+        "record": "9-2",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "John Paul Jones Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ACCNX",
+      "line": {
+        "provider": "DraftKings",
+        "details": "UVA -18.5",
+        "spread": -18.5,
+        "total": 125.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401906901",
+      "league": "ncaawb",
+      "start": "2026-12-22T18:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 1:00 PM EST",
+      "home": {
+        "name": "Florida Gators",
+        "abbr": "FLA",
+        "record": "9-4",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Florida A&M Rattlers",
+        "abbr": "FAMU",
+        "record": "3-8",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Tower Hill Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "SECN+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "FLA -37.5",
+        "spread": -37.5,
+        "total": 142.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401906072",
+      "league": "ncaawb",
+      "start": "2026-12-22T20:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 3:00 PM EST",
+      "home": {
+        "name": "California Golden Bears",
+        "abbr": "CAL",
+        "record": "12-1",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Southern Utah Thunderbirds",
+        "abbr": "SUU",
+        "record": "7-6",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Haas Pavilion",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ACCNX",
+      "line": {
+        "provider": "DraftKings",
+        "details": "CAL -23.5",
+        "spread": -23.5,
+        "total": 140.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401923022",
+      "league": "ncaawb",
+      "start": "2026-12-22T23:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 6:00 PM EST",
+      "home": {
+        "name": "Creighton Bluejays",
+        "abbr": "CREI",
+        "record": "7-5",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Butler Bulldogs",
+        "abbr": "BTLR",
+        "record": "14-0",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "D.J. Sokol Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": "DraftKings",
+        "details": "BTLR -2.5",
+        "spread": 2.5,
+        "total": 132.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401913821",
+      "league": "ncaawb",
+      "start": "2026-12-22T16:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 11:00 AM EST",
+      "home": {
+        "name": "Northeastern Huskies",
+        "abbr": "NE",
+        "record": "3-6",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "UMass Lowell River Hawks",
+        "abbr": "UML",
+        "record": "7-6",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Cabot Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "FloSports",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401913704",
+      "league": "ncaawb",
+      "start": "2026-12-22T16:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 11:00 AM EST",
+      "home": {
+        "name": "Richmond Spiders",
+        "abbr": "RICH",
+        "record": "11-2",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Campbell Fighting Camels",
+        "abbr": "CAM",
+        "record": "2-11",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Robins Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401926085",
+      "league": "ncaawb",
+      "start": "2026-12-22T17:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 12:00 PM EST",
+      "home": {
+        "name": "UAB Blazers",
+        "abbr": "UAB",
+        "record": "6-6",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "UT Martin Skyhawks",
+        "abbr": "UTM",
+        "record": "5-9",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Bartow Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401919081",
+      "league": "ncaawb",
+      "start": "2026-12-22T17:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 12:00 PM EST",
+      "home": {
+        "name": "Marquette Golden Eagles",
+        "abbr": "MARQ",
+        "record": "6-8",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Alabama A&M Bulldogs",
+        "abbr": "AAMU",
+        "record": "4-7",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Al McGuire Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401918769",
+      "league": "ncaawb",
+      "start": "2026-12-22T17:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 12:00 PM EST",
+      "home": {
+        "name": "South Dakota Coyotes",
+        "abbr": "SDAK",
+        "record": "8-6",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Bellevue Bruins",
+        "abbr": "BLV",
+        "record": null,
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Sanford Coyote Sports Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "Summit League Network",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401918665",
+      "league": "ncaawb",
+      "start": "2026-12-22T17:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 12:00 PM EST",
+      "home": {
+        "name": "Northern Kentucky Norse",
+        "abbr": "NKU",
+        "record": "3-10",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Marshall Thundering Herd",
+        "abbr": "MRSH",
+        "record": "11-3",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Truist Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401912081",
+      "league": "ncaawb",
+      "start": "2026-12-22T17:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 12:00 PM EST",
+      "home": {
+        "name": "James Madison Dukes",
+        "abbr": "JMU",
+        "record": "9-5",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Georgia Southern Eagles",
+        "abbr": "GASO",
+        "record": "5-8",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Atlantic Union Bank Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401929099",
+      "league": "ncaawb",
+      "start": "2026-12-22T18:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 1:00 PM EST",
+      "home": {
+        "name": "Toledo Rockets",
+        "abbr": "TOL",
+        "record": "7-4",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Oakland Golden Grizzlies",
+        "abbr": "OAK",
+        "record": "6-6",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Savage Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401922360",
+      "league": "ncaawb",
+      "start": "2026-12-22T18:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 1:00 PM EST",
+      "home": {
+        "name": "UIC Flames",
+        "abbr": "UIC",
+        "record": "10-3",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Valparaiso Beacons",
+        "abbr": "VAL",
+        "record": "2-11",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Credit Union 1 Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401921309",
+      "league": "ncaawb",
+      "start": "2026-12-22T18:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 1:00 PM EST",
+      "home": {
+        "name": "St. John's Red Storm",
+        "abbr": "SJU",
+        "record": "11-3",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "New Haven Chargers",
+        "abbr": "NHVN",
+        "record": "4-8",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Carnesecca Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401921024",
+      "league": "ncaawb",
+      "start": "2026-12-22T18:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 1:00 PM EST",
+      "home": {
+        "name": "Ohio Bobcats",
+        "abbr": "OHIO",
+        "record": "5-4",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Davidson Wildcats",
+        "abbr": "DAV",
+        "record": "6-8",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Convocation Center (OH)",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401918719",
+      "league": "ncaawb",
+      "start": "2026-12-22T18:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 1:00 PM EST",
+      "home": {
+        "name": "App State Mountaineers",
+        "abbr": "APP",
+        "record": "6-7",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Carolina University Bruins",
+        "abbr": "CU",
+        "record": null,
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Holmes Convocation Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401913894",
+      "league": "ncaawb",
+      "start": "2026-12-22T18:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 1:00 PM EST",
+      "home": {
+        "name": "North Carolina Central Eagles",
+        "abbr": "NCCU",
+        "record": "4-13",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Queens University Royals",
+        "abbr": "QUC",
+        "record": "5-7",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "McDougald-McLendon Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": null,
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401911501",
+      "league": "ncaawb",
+      "start": "2026-12-22T18:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 1:00 PM EST",
+      "home": {
+        "name": "UNC Wilmington Seahawks",
+        "abbr": "UNCW",
+        "record": "7-2",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Gardner-Webb Runnin' Bulldogs",
+        "abbr": "GWEB",
+        "record": "1-11",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Trask Coliseum",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "FloSports",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401906114",
+      "league": "ncaawb",
+      "start": "2026-12-22T18:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 1:00 PM EST",
+      "home": {
+        "name": "Wake Forest Demon Deacons",
+        "abbr": "WAKE",
+        "record": "8-6",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Furman Paladins",
+        "abbr": "FUR",
+        "record": "10-4",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "LJVM Coliseum",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ACCNX",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401928019",
+      "league": "ncaawb",
+      "start": "2026-12-22T19:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 2:00 PM EST",
+      "home": {
+        "name": "SIU Edwardsville Cougars",
+        "abbr": "SIUE",
+        "record": "8-6",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "St. Francis (IL) Fighting Saints",
+        "abbr": "SFIL",
+        "record": null,
+        "rank": null,
+        "score": 0
+      },
+      "venue": "First Community Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401922358",
+      "league": "ncaawb",
+      "start": "2026-12-22T19:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 2:00 PM EST",
+      "home": {
+        "name": "Belmont Bruins",
+        "abbr": "BEL",
+        "record": "4-8",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Bradley Braves",
+        "abbr": "BRAD",
+        "record": "6-7",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Curb Event Center Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401918538",
+      "league": "ncaawb",
+      "start": "2026-12-22T19:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 2:00 PM EST",
+      "home": {
+        "name": "Missouri State Lady Bears",
+        "abbr": "MOST",
+        "record": "8-5",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Austin Peay Governors",
+        "abbr": "APSU",
+        "record": "6-5",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Great Southern Bank Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401926053",
+      "league": "ncaawb",
+      "start": "2026-12-22T20:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 3:00 PM EST",
+      "home": {
+        "name": "Northern Colorado Bears",
+        "abbr": "UNCO",
+        "record": "8-5",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "North Texas Mean Green",
+        "abbr": "UNT",
+        "record": "9-3",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Bank of Colorado Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401920505",
+      "league": "ncaawb",
+      "start": "2026-12-22T20:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 3:00 PM EST",
+      "home": {
+        "name": "Denver Pioneers",
+        "abbr": "DEN",
+        "record": "5-8",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Wyoming Cowgirls",
+        "abbr": "WYO",
+        "record": "4-8",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Hamilton Gymnasium",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401918826",
+      "league": "ncaawb",
+      "start": "2026-12-22T20:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 3:00 PM EST",
+      "home": {
+        "name": "Kansas City Roos",
+        "abbr": "KC",
+        "record": "5-9",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Lindenwood Lions",
+        "abbr": "LIN",
+        "record": "5-10",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Swinney Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "Summit League Network, Midco Sports Plus",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401928069",
+      "league": "ncaawb",
+      "start": "2026-12-22T21:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 4:00 PM EST",
+      "home": {
+        "name": "Fresno State Bulldogs",
+        "abbr": "FRES",
+        "record": "11-1",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Hawai'i Rainbow Wahine",
+        "abbr": "HAW",
+        "record": "3-8",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Save Mart Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "YouTube",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401917770",
+      "league": "ncaawb",
+      "start": "2026-12-22T21:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 4:00 PM EST",
+      "home": {
+        "name": "Boise State Broncos",
+        "abbr": "BOIS",
+        "record": "6-7",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Saint Mary's Gaels",
+        "abbr": "SMC",
+        "record": "3-10",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "ExtraMile Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "YouTube",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401917771",
+      "league": "ncaawb",
+      "start": "2026-12-22T22:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 5:00 PM EST",
+      "home": {
+        "name": "Nevada Wolf Pack",
+        "abbr": "NEV",
+        "record": "3-10",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Loyola Marymount Lions",
+        "abbr": "LMU",
+        "record": "10-3",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Lawlor Events Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "MW+",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401917769",
+      "league": "ncaawb",
+      "start": "2026-12-22T22:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 5:00 PM EST",
+      "home": {
+        "name": "Pacific Tigers",
+        "abbr": "PAC",
+        "record": "5-7",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Texas A&M-Corpus Christi Islanders",
+        "abbr": "AMCC",
+        "record": "4-7",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Alex G. Spanos Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401918711",
+      "league": "ncaawb",
+      "start": "2026-12-22T23:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 6:00 PM EST",
+      "home": {
+        "name": "Arkansas State Red Wolves",
+        "abbr": "ARST",
+        "record": "4-8",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Southern Indiana Screaming Eagles",
+        "abbr": "USI",
+        "record": "7-7",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "First National Bank Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401922359",
+      "league": "ncaawb",
+      "start": "2026-12-23T00:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 7:00 PM EST",
+      "home": {
+        "name": "Northern Iowa Panthers",
+        "abbr": "UNI",
+        "record": "2-9",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Southern Illinois Salukis",
+        "abbr": "SIU",
+        "record": "9-4",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "McLeod Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401919430",
+      "league": "ncaawb",
+      "start": "2026-12-23T00:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 7:00 PM EST",
+      "home": {
+        "name": "Dayton Flyers",
+        "abbr": "DAY",
+        "record": "7-4",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Coppin State Eagles",
+        "abbr": "COPP",
+        "record": "3-12",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "UD Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401918734",
+      "league": "ncaawb",
+      "start": "2026-12-23T00:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 7:00 PM EST",
+      "home": {
+        "name": "St. Thomas Tommies",
+        "abbr": "STMN",
+        "record": "7-5",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Green Bay Phoenix",
+        "abbr": "GB",
+        "record": "10-3",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Lee & Penny Anderson Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "Summit League Network, Midco Sports Plus",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    }
+  ],
+  "nhl": [
+    {
+      "id": "401892983",
+      "league": "nhl",
+      "start": "2026-12-23T00:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 7:00 PM EST",
+      "home": {
+        "name": "Tampa Bay Lightning",
+        "abbr": "TB",
+        "record": "20-12-4",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "St. Louis Blues",
+        "abbr": "STL",
+        "record": "20-14-4",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Benchmark International Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "TNT, truTV",
+      "line": {
+        "provider": "DraftKings",
+        "details": "TB -245",
+        "spread": -1.5,
+        "total": 6.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401892984",
+      "league": "nhl",
+      "start": "2026-12-23T00:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 7:00 PM EST",
+      "home": {
+        "name": "New York Islanders",
+        "abbr": "NYI",
+        "record": "17-12-7",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Boston Bruins",
+        "abbr": "BOS",
+        "record": "19-16-1",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "UBS Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+, MSGSN, NESN",
+      "line": {
+        "provider": "DraftKings",
+        "details": "BOS -115",
+        "spread": 1.5,
+        "total": 6.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401892985",
+      "league": "nhl",
+      "start": "2026-12-23T00:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 7:00 PM EST",
+      "home": {
+        "name": "New York Rangers",
+        "abbr": "NYR",
+        "record": "18-16-3",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "New Jersey Devils",
+        "abbr": "NJ",
+        "record": "27-10-0",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Madison Square Garden",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+, MSG2, MSG",
+      "line": {
+        "provider": "DraftKings",
+        "details": "NJ -162",
+        "spread": 1.5,
+        "total": 6.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401892986",
+      "league": "nhl",
+      "start": "2026-12-23T00:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 7:00 PM EST",
+      "home": {
+        "name": "Pittsburgh Penguins",
+        "abbr": "PIT",
+        "record": "15-18-3",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Buffalo Sabres",
+        "abbr": "BUF",
+        "record": "18-13-5",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "PPG Paints Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+, MSGB",
+      "line": {
+        "provider": "DraftKings",
+        "details": "BUF -118",
+        "spread": 1.5,
+        "total": 6.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401892987",
+      "league": "nhl",
+      "start": "2026-12-23T00:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 7:00 PM EST",
+      "home": {
+        "name": "Columbus Blue Jackets",
+        "abbr": "CBJ",
+        "record": "17-17-1",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Montreal Canadiens",
+        "abbr": "MTL",
+        "record": "18-12-7",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Nationwide Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+, CBJNHL",
+      "line": {
+        "provider": "DraftKings",
+        "details": "MTL -162",
+        "spread": 1.5,
+        "total": 6.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401892988",
+      "league": "nhl",
+      "start": "2026-12-23T00:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 7:00 PM EST",
+      "home": {
+        "name": "Detroit Red Wings",
+        "abbr": "DET",
+        "record": "13-18-5",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Toronto Maple Leafs",
+        "abbr": "TOR",
+        "record": "12-20-6",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Little Caesars Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+, DSN",
+      "line": {
+        "provider": "DraftKings",
+        "details": "DET -155",
+        "spread": -1.5,
+        "total": 5.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401892989",
+      "league": "nhl",
+      "start": "2026-12-23T01:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 8:00 PM EST",
+      "home": {
+        "name": "Nashville Predators",
+        "abbr": "NSH",
+        "record": "19-10-7",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Winnipeg Jets",
+        "abbr": "WPG",
+        "record": "18-15-5",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Bridgestone Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+, Scripps Sports",
+      "line": {
+        "provider": "DraftKings",
+        "details": "NSH -162",
+        "spread": -1.5,
+        "total": 6.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401892990",
+      "league": "nhl",
+      "start": "2026-12-23T01:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 8:00 PM EST",
+      "home": {
+        "name": "Dallas Stars",
+        "abbr": "DAL",
+        "record": "21-12-2",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Calgary Flames",
+        "abbr": "CGY",
+        "record": "14-19-4",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "American Airlines Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+, Prime Video (Local), KDFW 4",
+      "line": {
+        "provider": "DraftKings",
+        "details": "DAL -245",
+        "spread": -1.5,
+        "total": 5.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401892991",
+      "league": "nhl",
+      "start": "2026-12-23T01:00Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 8:00 PM EST",
+      "home": {
+        "name": "Minnesota Wild",
+        "abbr": "MIN",
+        "record": "24-7-7",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Los Angeles Kings",
+        "abbr": "LA",
+        "record": "14-17-3",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Grand Casino Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "Disney+, ESPN+, Hulu",
+      "line": {
+        "provider": "DraftKings",
+        "details": "MIN -192",
+        "spread": -1.5,
+        "total": 5.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401892993",
+      "league": "nhl",
+      "start": "2026-12-23T02:30Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 9:30 PM EST",
+      "home": {
+        "name": "Anaheim Ducks",
+        "abbr": "ANA",
+        "record": "17-18-3",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Vegas Golden Knights",
+        "abbr": "VGK",
+        "record": "20-8-9",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Honda Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "TNT, truTV",
+      "line": {
+        "provider": "DraftKings",
+        "details": "VGK -118",
+        "spread": 1.5,
+        "total": 6.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401892992",
+      "league": "nhl",
+      "start": "2026-12-23T02:40Z",
+      "state": "pre",
+      "status": "Tue, December 22nd at 9:40 PM EST",
+      "home": {
+        "name": "Seattle Kraken",
+        "abbr": "SEA",
+        "record": "15-13-7",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "San Jose Sharks",
+        "abbr": "SJ",
+        "record": "18-18-3",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Climate Pledge Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+, NBC Sports BA, KONG, Prime Video (Local)",
+      "line": {
+        "provider": "DraftKings",
+        "details": "SJ -122",
+        "spread": 1.5,
+        "total": 6.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    }
+  ]
+}
