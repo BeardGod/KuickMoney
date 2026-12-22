@@ -6,7 +6,7 @@ import pytest
 
 from kuick_analyst import odds
 from kuick_analyst.analyst import Analyst, split_report
-from kuick_analyst.espn import parse_scoreboard
+from kuick_analyst.espn import _line, parse_scoreboard
 from kuick_analyst.leagues import LEAGUES, resolve
 from kuick_analyst.ledger import Ledger, grade_pick
 from kuick_analyst.report import picks_table
@@ -27,6 +27,14 @@ def test_parse_scoreboard(games):
     assert kc.weather == "Sunny 68F" and kc.broadcast == "CBS"
     assert dal.state == "post" and dal.away.score == 24 and dal.line.details is None
 
+
+
+def test_line_skips_null_odds_entries():
+    # ESPN sent {"odds": [null, {...}]} for some games on Dec 19-21, 2026, which crashed the run.
+    line = _line({"odds": [None, {"provider": {"name": "ESPN BET"}, "details": "BOS -3.5",
+                                  "spread": -3.5, "overUnder": 220.5}]})
+    assert line.provider == "ESPN BET" and line.spread == -3.5 and line.total == 220.5
+    assert _line({"odds": [None]}).details is None
 
 def test_odds_math():
     assert odds.american_to_decimal(150) == 2.5
@@ -127,3 +135,20 @@ def test_analyst_handles_pause_turn():
     assert a.usage == {"input_tokens": 20, "output_tokens": 10}
     assert calls[1]["messages"][1]["role"] == "assistant"
     assert calls[0]["model"] == "claude-opus-5-5" and calls[0]["fallbacks"] == "default"
+
+
+def test_run_without_api_key_saves_slate(tmp_path, monkeypatch):
+    # No Claude API key: the run should grade, save the slate and succeed instead of failing.
+    from kuick_analyst import cli
+    monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
+    monkeypatch.delenv("ANTHROPIC_AUTH_TOKEN", raising=False)
+    monkeypatch.setattr(cli, "HOME", tmp_path)
+    monkeypatch.setattr(cli, "grade", lambda ledger, session: 0)
+    monkeypatch.setattr(cli, "build_slate", lambda lg, date, n, s: [{"id": "1", "league": lg.key}])
+    import datetime as dt
+    args = SimpleNamespace(model=None, effort="high", max_searches=0, leagues=["nfl"],
+                           date=dt.date(2026, 12, 22), max_games=10)
+    assert cli.cmd_run(args) == 0
+    out = tmp_path / "reports" / "2026-12-22"
+    assert json.loads((out / "slate.json").read_text()) == {"nfl": [{"id": "1", "league": "nfl"}]}
+    assert "AI analysis skipped" in (out / "README.md").read_text()

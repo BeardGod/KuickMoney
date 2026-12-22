@@ -47,14 +47,15 @@ def write_league_report(out_dir: Path, date: str, league_name: str, a: Analysis)
 
 
 def write_daily_index(out_dir: Path, date: str, analyses: list[tuple[str, Analysis]],
-                      skipped: list[str], track_record: str) -> Path:
+                      skipped: list[str], track_record: str, note: str = "") -> Path:
     out_dir.mkdir(parents=True, exist_ok=True)
     all_picks = [p for _, a in analyses for p in a.picks]
     links = "\n".join(f"- [{name}]({a.league}.md) - {len(a.picks)} pick(s)" for name, a in analyses)
     path = out_dir / "README.md"
     path.write_text(
         f"# KuickMoney daily card - {date}\n\n{DISCLAIMER}\n\n"
-        f"## All picks\n\n{picks_table(all_picks)}\n\n"
+        + (f"{note}\n\n" if note else "")
+        + f"## All picks\n\n{picks_table(all_picks)}\n\n"
         f"## League reports\n\n{links or '_No leagues analyzed._'}\n\n"
         + (f"No games today: {', '.join(skipped)}\n\n" if skipped else "")
         + f"## Track record\n\n{track_record}\n")
