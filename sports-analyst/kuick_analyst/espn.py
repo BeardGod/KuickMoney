@@ -88,7 +88,8 @@ def _team(c: dict[str, Any]) -> Team:
 
 
 def _line(comp: dict[str, Any]) -> Line:
-    odds = comp.get("odds") or []
+    # ESPN sometimes sends null entries in the odds list; use the first real one.
+    odds = [o for o in (comp.get("odds") or []) if isinstance(o, dict)]
     if not odds:
         return Line()
     o = odds[0]

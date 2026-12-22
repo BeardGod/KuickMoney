@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import json
 import logging
 import os
 import time
@@ -54,7 +55,7 @@ def cmd_slate(args: argparse.Namespace) -> int:
     for lg in resolve(args.leagues):
         try:
             slate = build_slate(lg, args.date, args.max_games, s)
-        except requests.RequestException as e:
+        except Exception as e:
             print(f"\n== {lg.name}: could not load schedule ({e.__class__.__name__})")
             continue
         print(f"\n== {lg.name}: {len(slate)} upcoming game(s)")
@@ -92,17 +93,25 @@ def cmd_run(args: argparse.Namespace) -> int:
 
     date_s = args.date.isoformat()
     out_dir = HOME / "reports" / date_s
-    analyst = Analyst(model=args.model, effort=args.effort, max_searches=args.max_searches)
-    analyses, skipped = [], []
+    # Without a Claude API key, still grade picks and save today's games and lines (slate.json),
+    # but skip the AI analysis instead of failing every league.
+    has_key = bool(os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("ANTHROPIC_AUTH_TOKEN"))
+    analyst = Analyst(model=args.model, effort=args.effort, max_searches=args.max_searches) if has_key else None
+    if not has_key:
+        log.warning("No ANTHROPIC_API_KEY set: saving today's slate without AI analysis")
+    analyses, skipped, slates = [], [], {}
     for lg in resolve(args.leagues):
         try:
             slate = build_slate(lg, args.date, args.max_games, session)
-        except requests.RequestException as e:
+        except Exception as e:  # bad schedule data for one league shouldn't sink the whole card
             log.error("Could not load %s schedule: %s", lg.name, e)
             skipped.append(lg.name)
             continue
         if not slate:
             skipped.append(lg.name)
+            continue
+        slates[lg.key] = slate
+        if analyst is None:
             continue
         log.info("Analyzing %s: %d game(s)", lg.name, len(slate))
         try:
@@ -116,7 +125,13 @@ def cmd_run(args: argparse.Namespace) -> int:
         analyses.append((lg.name, a))
         log.info("%s: %d pick(s)", lg.name, len(a.picks))
 
-    index = write_daily_index(out_dir, date_s, analyses, skipped, track_record)
+    note = ""
+    if analyst is None:
+        out_dir.mkdir(parents=True, exist_ok=True)
+        (out_dir / "slate.json").write_text(json.dumps(slates, indent=2, default=str))
+        note = ("AI analysis skipped: no Claude API key is set for this run. "
+                "Today's games and lines are saved in [slate.json](slate.json).")
+    index = write_daily_index(out_dir, date_s, analyses, skipped, track_record, note=note)
     write_performance(HOME / "reports" / "performance.md", ledger.summary(), ledger.picks)
     all_picks = [p for _, a in analyses for p in a.picks]
     if send_telegram(date_s, all_picks):
