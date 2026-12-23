@@ -1,0 +1,833 @@
+{
+  "ncaaf": [
+    {
+      "id": "401874413",
+      "league": "ncaaf",
+      "start": "2026-12-23T22:30Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 5:30 PM EST",
+      "home": {
+        "name": "Air Force Falcons",
+        "abbr": "AFA",
+        "record": "9-3",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "UTSA Roadrunners",
+        "abbr": "UTSA",
+        "record": "11-2",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Amon G. Carter Stadium",
+      "neutral": true,
+      "weather": "Mostly sunny 44F",
+      "broadcast": "ESPN",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "AF -9.5",
+        "spread": -9.5,
+        "total": 53.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401915245",
+      "league": "ncaaf",
+      "start": "2026-12-24T00:30Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 7:30 PM EST",
+      "home": {
+        "name": "Oregon State Beavers",
+        "abbr": "ORST",
+        "record": "7-5",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Stanford Cardinal",
+        "abbr": "STAN",
+        "record": "7-5",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Snapdragon Stadium",
+      "neutral": true,
+      "weather": "Sunny 58F",
+      "broadcast": "CW",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "ORST -1.5",
+        "spread": -1.5,
+        "total": 64.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401874414",
+      "league": "ncaaf",
+      "start": "2026-12-24T02:00Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 9:00 PM EST",
+      "home": {
+        "name": "New Mexico Lobos",
+        "abbr": "UNM",
+        "record": "11-2",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Liberty Flames",
+        "abbr": "LIB",
+        "record": "11-2",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Ford Center At The Star",
+      "neutral": true,
+      "weather": "6 43F",
+      "broadcast": "ESPN",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "LIB -3",
+        "spread": 3.0,
+        "total": 45.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    }
+  ],
+  "nba": [
+    {
+      "id": "401910172",
+      "league": "nba",
+      "start": "2026-12-24T00:00Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 7:00 PM EST",
+      "home": {
+        "name": "Atlanta Hawks",
+        "abbr": "ATL",
+        "record": "17-11",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "record": "17-12",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "State Farm Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "NBA League Pass",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "ATL -2.5",
+        "spread": -2.5,
+        "total": 219.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401910173",
+      "league": "nba",
+      "start": "2026-12-24T00:00Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 7:00 PM EST",
+      "home": {
+        "name": "Orlando Magic",
+        "abbr": "ORL",
+        "record": "15-13",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Charlotte Hornets",
+        "abbr": "CHA",
+        "record": "10-18",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Kia Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "NBA League Pass",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "ORL -3.5",
+        "spread": -3.5,
+        "total": 207.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401910174",
+      "league": "nba",
+      "start": "2026-12-24T00:00Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 7:00 PM EST",
+      "home": {
+        "name": "Washington Wizards",
+        "abbr": "WSH",
+        "record": "11-19",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Cleveland Cavaliers",
+        "abbr": "CLE",
+        "record": "13-17",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Capital One Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "NBA League Pass, MNMT",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "CLE -8.5",
+        "spread": 8.5,
+        "total": 224.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401910175",
+      "league": "nba",
+      "start": "2026-12-24T00:30Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 7:30 PM EST",
+      "home": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "record": "21-8",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "record": "17-12",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "TD Garden",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "NBA League Pass, BlazerVision",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "BOS -10.5",
+        "spread": -10.5,
+        "total": 215.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401910176",
+      "league": "nba",
+      "start": "2026-12-24T00:30Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 7:30 PM EST",
+      "home": {
+        "name": "Brooklyn Nets",
+        "abbr": "BKN",
+        "record": "11-18",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "San Antonio Spurs",
+        "abbr": "SA",
+        "record": "25-6",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Barclays Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "NBA League Pass, DAZN (YES)",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "SA -11.5",
+        "spread": 11.5,
+        "total": 215.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401910177",
+      "league": "nba",
+      "start": "2026-12-24T00:30Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 7:30 PM EST",
+      "home": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "record": "20-9",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "record": "12-17",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Kaseya Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "NBA League Pass",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "MIA -8.5",
+        "spread": -8.5,
+        "total": 236.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401910178",
+      "league": "nba",
+      "start": "2026-12-24T00:30Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 7:30 PM EST",
+      "home": {
+        "name": "New York Knicks",
+        "abbr": "NY",
+        "record": "15-14",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Utah Jazz",
+        "abbr": "UTAH",
+        "record": "7-23",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Madison Square Garden",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "NBA League Pass, KJZZ-TV, Jazz+",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "NY -6.5",
+        "spread": -6.5,
+        "total": 224.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401910179",
+      "league": "nba",
+      "start": "2026-12-24T00:30Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 7:30 PM EST",
+      "home": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "record": "19-10",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "abbr": "HOU",
+        "record": "21-8",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Xfinity Mobile Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "Prime Video",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "HOU -5.5",
+        "spread": 5.5,
+        "total": 224.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401910180",
+      "league": "nba",
+      "start": "2026-12-24T01:00Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 8:00 PM EST",
+      "home": {
+        "name": "Memphis Grizzlies",
+        "abbr": "MEM",
+        "record": "20-11",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Toronto Raptors",
+        "abbr": "TOR",
+        "record": "12-17",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "FedExForum",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "NBA League Pass",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "MEM -6.5",
+        "spread": -6.5,
+        "total": 217.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401910181",
+      "league": "nba",
+      "start": "2026-12-24T01:00Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 8:00 PM EST",
+      "home": {
+        "name": "Milwaukee Bucks",
+        "abbr": "MIL",
+        "record": "5-26",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Minnesota Timberwolves",
+        "abbr": "MIN",
+        "record": "20-10",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Fiserv Forum",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "NBA League Pass, DAZN MIN, MyMi, Bucks App",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "MIN -11.5",
+        "spread": 11.5,
+        "total": 227.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401910182",
+      "league": "nba",
+      "start": "2026-12-24T01:00Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 8:00 PM EST",
+      "home": {
+        "name": "New Orleans Pelicans",
+        "abbr": "NO",
+        "record": "8-23",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "record": "15-14",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Smoothie King Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "NBA League Pass, KSBI, Thunder App, GCSEN, Pelicans.com",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "OKC -2.5",
+        "spread": 2.5,
+        "total": 226.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401910183",
+      "league": "nba",
+      "start": "2026-12-24T02:00Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 9:00 PM EST",
+      "home": {
+        "name": "Phoenix Suns",
+        "abbr": "PHX",
+        "record": "15-14",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Indiana Pacers",
+        "abbr": "IND",
+        "record": "12-17",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Mortgage Matchup Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "NBA League Pass, DAZN IND, Suns Live, Arizona's Family CBS5, KPHE, KPHO, Arizona's Family 3TV",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "PHX -2.5",
+        "spread": -2.5,
+        "total": 223.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401910184",
+      "league": "nba",
+      "start": "2026-12-24T03:00Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 10:00 PM EST",
+      "home": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "record": "23-6",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "record": "15-12",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "crypto.com Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "Prime Video, Spectrum Sports Net, Spectrum Sports Net +",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "LAL -3.5",
+        "spread": -3.5,
+        "total": 234.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401910185",
+      "league": "nba",
+      "start": "2026-12-24T03:00Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 10:00 PM EST",
+      "home": {
+        "name": "Sacramento Kings",
+        "abbr": "SAC",
+        "record": "4-24",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "record": "17-11",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Golden 1 Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "NBA League Pass, KFAA-TV, MavsTV",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "DAL -7.5",
+        "spread": 7.5,
+        "total": 227.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401910186",
+      "league": "nba",
+      "start": "2026-12-24T03:30Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 10:30 PM EST",
+      "home": {
+        "name": "LA Clippers",
+        "abbr": "LAC",
+        "record": "5-23",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Golden State Warriors",
+        "abbr": "GS",
+        "record": "15-14",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Intuit Dome",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "NBA League Pass, ClipperVision",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "GS -4.5",
+        "spread": 4.5,
+        "total": 229.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    }
+  ],
+  "ncaamb": [
+    {
+      "id": "401920577",
+      "league": "ncaamb",
+      "start": "2026-12-24T01:00Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 8:00 PM EST",
+      "home": {
+        "name": "Seton Hall Pirates",
+        "abbr": "HALL",
+        "record": "12-1",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "St. John's Red Storm",
+        "abbr": "SJU",
+        "record": "11-2",
+        "rank": 14,
+        "score": 0
+      },
+      "venue": "Prudential Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "FS1",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "SJU -7.5",
+        "spread": 7.5,
+        "total": 140.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401929173",
+      "league": "ncaamb",
+      "start": "2026-12-23T20:30Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 3:30 PM EST",
+      "home": {
+        "name": "Boise State Broncos",
+        "abbr": "BOIS",
+        "record": "9-4",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "New Mexico Lobos",
+        "abbr": "UNM",
+        "record": "9-3",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Pavilion (CA)",
+      "neutral": true,
+      "weather": "1 64F",
+      "broadcast": "USA Net",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "UNM -3.5",
+        "spread": 3.5,
+        "total": 162.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401920576",
+      "league": "ncaamb",
+      "start": "2026-12-23T23:00Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 6:00 PM EST",
+      "home": {
+        "name": "Butler Bulldogs",
+        "abbr": "BTLR",
+        "record": "8-5",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Marquette Golden Eagles",
+        "abbr": "MARQ",
+        "record": "9-4",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Hinkle Fieldhouse",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "FS1",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "MARQ -8.5",
+        "spread": 8.5,
+        "total": 146.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401917589",
+      "league": "ncaamb",
+      "start": "2026-12-23T23:00Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 6:00 PM EST",
+      "home": {
+        "name": "Oregon State Beavers",
+        "abbr": "ORST",
+        "record": "13-1",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Santa Clara Broncos",
+        "abbr": "SCU",
+        "record": "9-5",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Pavilion (CA)",
+      "neutral": true,
+      "weather": "1 64F",
+      "broadcast": "USA Net",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "ORST -2.5",
+        "spread": -2.5,
+        "total": 167.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401911194",
+      "league": "ncaamb",
+      "start": "2026-12-24T00:00Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 7:00 PM EST",
+      "home": {
+        "name": "Dayton Flyers",
+        "abbr": "DAY",
+        "record": "6-7",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "SE Louisiana Lions",
+        "abbr": "SELA",
+        "record": "6-8",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "UD Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "DAY -16.5",
+        "spread": -16.5,
+        "total": 142.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401921738",
+      "league": "ncaamb",
+      "start": "2026-12-24T01:00Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 8:00 PM EST",
+      "home": {
+        "name": "Arizona State Sun Devils",
+        "abbr": "ASU",
+        "record": "9-3",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Idaho Vandals",
+        "abbr": "IDHO",
+        "record": "6-7",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Desert Financial Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "ASU -21.5",
+        "spread": -21.5,
+        "total": 145.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401920863",
+      "league": "ncaamb",
+      "start": "2026-12-24T00:00Z",
+      "state": "pre",
+      "status": "Wed, December 23rd at 7:00 PM EST",
+      "home": {
+        "name": "Marshall Thundering Herd",
+        "abbr": "MRSH",
+        "record": "7-6",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "WVU Tech Golden Bears",
+        "abbr": "WVUT",
+        "record": null,
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Cam Henderson Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ESPN+",
+      "line": {
+        "provider": null,
+        "details": null,
+        "spread": null,
+        "total": null,
+        "home_ml": null,
+        "away_ml": null
+      }
+    }
+  ]
+}
