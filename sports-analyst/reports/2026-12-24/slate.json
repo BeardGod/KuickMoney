@@ -1,0 +1,72 @@
+{
+  "nfl": [
+    {
+      "id": "401873140",
+      "league": "nfl",
+      "start": "2026-12-25T01:15Z",
+      "state": "pre",
+      "status": "Thu, December 24th at 8:15 PM EST",
+      "home": {
+        "name": "Philadelphia Eagles",
+        "abbr": "PHI",
+        "record": "4-10",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Houston Texans",
+        "abbr": "HOU",
+        "record": "5-9",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Lincoln Financial Field",
+      "neutral": false,
+      "weather": "Rain 58F",
+      "broadcast": "Prime Video",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "HOU -6.5",
+        "spread": 6.5,
+        "total": 35.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    }
+  ],
+  "ncaaf": [
+    {
+      "id": "401874416",
+      "league": "ncaaf",
+      "start": "2026-12-25T00:00Z",
+      "state": "pre",
+      "status": "Thu, December 24th at 7:00 PM EST",
+      "home": {
+        "name": "UNLV Rebels",
+        "abbr": "UNLV",
+        "record": "8-4",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "San Diego State Aztecs",
+        "abbr": "SDSU",
+        "record": "6-7",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Clarence T.C. Ching Athletics Complex",
+      "neutral": true,
+      "weather": "Partly sunny 79F",
+      "broadcast": "ESPN",
+      "line": {
+        "provider": "Draft Kings",
+        "details": "UNLV -5.5",
+        "spread": -5.5,
+        "total": 50.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    }
+  ]
+}
