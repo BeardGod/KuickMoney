@@ -1,0 +1,171 @@
+{
+  "nfl": [
+    {
+      "id": "401873142",
+      "league": "nfl",
+      "start": "2026-12-25T21:30Z",
+      "state": "pre",
+      "status": "Fri, December 25th at 4:30 PM EST",
+      "home": {
+        "name": "Denver Broncos",
+        "abbr": "DEN",
+        "record": "11-3",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Buffalo Bills",
+        "abbr": "BUF",
+        "record": "12-2",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Empower Field at Mile High",
+      "neutral": false,
+      "weather": "Partly sunny 55F",
+      "broadcast": "Netflix",
+      "line": {
+        "provider": "DraftKings",
+        "details": "BUF -3",
+        "spread": 3.0,
+        "total": 53.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401873143",
+      "league": "nfl",
+      "start": "2026-12-26T01:15Z",
+      "state": "pre",
+      "status": "Fri, December 25th at 8:15 PM EST",
+      "home": {
+        "name": "Seattle Seahawks",
+        "abbr": "SEA",
+        "record": "9-5",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Los Angeles Rams",
+        "abbr": "LAR",
+        "record": "8-6",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Lumen Field",
+      "neutral": false,
+      "weather": "Intermittent clouds 45F",
+      "broadcast": "Fox",
+      "line": {
+        "provider": "DraftKings",
+        "details": "SEA -3.5",
+        "spread": -3.5,
+        "total": 38.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    }
+  ],
+  "nba": [
+    {
+      "id": "401909099",
+      "league": "nba",
+      "start": "2026-12-25T22:00Z",
+      "state": "pre",
+      "status": "Fri, December 25th at 5:00 PM EST",
+      "home": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "record": "23-7",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "record": "19-11",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "crypto.com Arena",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ABC, ESPN",
+      "line": {
+        "provider": "DraftKings",
+        "details": "LAL -1.5",
+        "spread": -1.5,
+        "total": 219.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401909100",
+      "league": "nba",
+      "start": "2026-12-26T01:00Z",
+      "state": "pre",
+      "status": "Fri, December 25th at 8:00 PM EST",
+      "home": {
+        "name": "Minnesota Timberwolves",
+        "abbr": "MIN",
+        "record": "21-10",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "record": "16-14",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Target Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ABC, ESPN",
+      "line": {
+        "provider": "DraftKings",
+        "details": "MIN -4.5",
+        "spread": -4.5,
+        "total": 223.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    },
+    {
+      "id": "401909101",
+      "league": "nba",
+      "start": "2026-12-26T03:30Z",
+      "state": "pre",
+      "status": "Fri, December 25th at 10:30 PM EST",
+      "home": {
+        "name": "Golden State Warriors",
+        "abbr": "GS",
+        "record": "15-15",
+        "rank": null,
+        "score": 0
+      },
+      "away": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "record": "16-12",
+        "rank": null,
+        "score": 0
+      },
+      "venue": "Chase Center",
+      "neutral": false,
+      "weather": null,
+      "broadcast": "ABC, ESPN",
+      "line": {
+        "provider": "DraftKings",
+        "details": "DEN -4.5",
+        "spread": 4.5,
+        "total": 235.5,
+        "home_ml": null,
+        "away_ml": null
+      }
+    }
+  ]
+}
